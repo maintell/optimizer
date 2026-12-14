@@ -321,92 +321,45 @@
 	"virtualAdapters": "Virtuální adaptéry",
 	"keyboards": "Klávesnice",
 	"pointings": "Polohovací zařízení",
-	"performanceTip": "Sbírka interních nastavení systému Windows pro optimalizaci výkonu.
-Lze zcela bezpečně aplikovat.
-
-- Zkracuje dobu čekání před ukončením nereagujících procesů.
-- Snižuje dobu zpoždění zobrazení nabídky.
-- Vypíná upozornění na kontrolu malého místa na disku
-- Zakáže funkci třesení pro minimalizaci
-- Vždy zobrazovat přípony souborů
-- Zobrazovat skryté soubory",
-	"networkTip": "Systém Windows implementoval mechanismus síťového omezení, který omezuje
-síťový provoz při spouštění multimediálních aplikací. Může také snížit síťový
-výkon při hraní online her.",
-	"smartScreenTip": "SmartScreen automaticky skenuje soubory, stahování a webové stránky, blokuje
-již známý nebezpečný obsah a varuje vás před jeho spuštěním.",
-	"systemRestoreTip": "Obnovení systému je funkce, která umožňuje vrátit stav systému Windows do původního stavu
-aby bylo možné zotavit se z poruch nebo jiných problémů.",
+	"performanceTip": "Sbírka interních nastavení systému Windows pro optimalizaci výkonu.\r\nLze zcela bezpečně aplikovat.\r\n\r\n- Zkracuje dobu čekání před ukončením nereagujících procesů.\r\n- Snižuje dobu zpoždění zobrazení nabídky.\r\n- Vypíná upozornění na kontrolu malého místa na disku\r\n- Zakáže funkci třesení pro minimalizaci\r\n- Vždy zobrazovat přípony souborů\r\n- Zobrazovat skryté soubory",
+	"networkTip": "Systém Windows implementoval mechanismus síťového omezení, který omezuje\r\nsíťový provoz při spouštění multimediálních aplikací. Může také snížit síťový\r\nvýkon při hraní online her.",
+	"smartScreenTip": "SmartScreen automaticky skenuje soubory, stahování a webové stránky, blokuje\r\njiž známý nebezpečný obsah a varuje vás před jeho spuštěním.",
+	"systemRestoreTip": "Obnovení systému je funkce, která umožňuje vrátit stav systému Windows do původního stavu\r\naby bylo možné zotavit se z poruch nebo jiných problémů.",
 	"reportingTip": "Služba Hlášení chyb shromažďuje pády a chyby aplikací a odesílá je společnosti Microsoft.",
 	"defenderTelemetryTip": "Zakáže hlášení MAPS, odesílání vzorků souborů a hlášení infekcí nástrojem pro odstranění škodlivého softwaru, stejně jako funkci Block at First Sight a ochranu před potenciálně nežádoucími aplikacemi. Tím se omezí některé cloudové ochrany.",
-	"telemetryTasksTip": "Telemetrické služby pravidelně odesílají údaje o používání a výkonu Microsoftu,
-pro budoucí zlepšení.",
-	"officeTelemetryTip": "Office telemetrie pravidelně odesílá údaje o používání a výkonu
-Microsoftu, pro budoucí zlepšení.",
+	"telemetryTasksTip": "Telemetrické služby pravidelně odesílají údaje o používání a výkonu Microsoftu,\r\npro budoucí zlepšení.",
+	"officeTelemetryTip": "Office telemetrie pravidelně odesílá údaje o používání a výkonu\r\nMicrosoftu, pro budoucí zlepšení.",
 	"ffTelemetryTip": "Zakáže telemetrické služby a služby hlášení dat prohlížeče Mozilla Firefox.",
 	"vsTip": "Zakáže funkce telemetrie a zpětné vazby aplikace Visual Studio, včetně klienta SQM.",
 	"chromeTelemetryTip": "Zakáže nástroj pro telemetrii a hlášení chyb Google Chromu (je známý tím, že způsobuje vysoké využití procesoru).",
 	"printTip": "Tisková služba je zodpovědná za detekci, instalaci a používání tiskáren.",
 	"faxTip": "Faxová služba je zodpovědná za odesílání a příjem faxů.",
 	"mediaSharingTip": "Sdílení přehrávače médií umožňuje sdílení domácích médií pro přehrávač Windows Media Player.",
-	"stickyTip": "Sticky Keys je funkce pro usnadnění přístupu, která pomáhá uživatelům systému Windows s
-tělesným postižením omezit druh pohybu spojený
-s opakovaným namáháním.",
-	"homegroupTip": "Domácí skupina je funkce, která umožňuje sdílet soubory
-v domácí síti pomocí Průzkumníka Windows.",
-	"superfetchTip": "Superfetch přednačítá běžně používané aplikace do paměti RAM, což způsobuje vysoké využití disku,
-zejména na pevných discích..",
+	"stickyTip": "Sticky Keys je funkce pro usnadnění přístupu, která pomáhá uživatelům systému Windows s\r\ntělesným postižením omezit druh pohybu spojený\r\ns opakovaným namáháním.",
+	"homegroupTip": "Domácí skupina je funkce, která umožňuje sdílet soubory\r\nv domácí síti pomocí Průzkumníka Windows.",
+	"superfetchTip": "Superfetch přednačítá běžně používané aplikace do paměti RAM, což způsobuje vysoké využití disku,\r\nzejména na pevných discích..",
 	"compatTip": "Služba Compatibility Assistant zjišťuje známé problémy s kompatibilitou starších programů.",
 	"disableOneDriveTip": "Zakáže integraci cloudového úložiště OneDrive.",
 	"oldMixerTip": "Obnoví klasický ovládací panel směšovače hlasitosti.",
-	"oldExplorerTip": "- Zakáže historii Rychlého přístupu
-- Nastaví výchozí zobrazení Průzkumníka souborů na Tento počítač
-- Zakáže zobrazení posledních souborů
-- Odstraní z hlavního panelu položky Hledat, Úkoly a Počasí
-- Zakáže historii souborů",
+	"oldExplorerTip": "- Zakáže historii Rychlého přístupu\r\n- Nastaví výchozí zobrazení Průzkumníka souborů na Tento počítač\r\n- Zakáže zobrazení posledních souborů\r\n- Odstraní z hlavního panelu položky Hledat, Úkoly a Počasí\r\n- Zakáže historii souborů",
 	"adsTip": "Zabrání zobrazování reklam v nabídce Start.",
 	"uODTip": "Úplně odstraní integraci cloudového úložiště OneDrive.",
 	"peopleTip": "Lidé je nová funkce zobrazující poslední kontakty na hlavním panelu.",
 	"longPathsTip": "Odstraní omezení maximální délky cesty na 256 znaků.",
 	"inkTip": "Windows Ink (Inkoust systému Windows) podporuje digitální pera pro kreslení na obrazovku.",
-	"spellTip": "Funkce pouze s dotykovou klávesnicí, jako jsou:
-
-- Automatická korekce
-- Návrhy textu
-- Kontrola pravopisu",
+	"spellTip": "Funkce pouze s dotykovou klávesnicí, jako jsou:\r\n\r\n- Automatická korekce\r\n- Návrhy textu\r\n- Kontrola pravopisu",
 	"xboxTip": "Xbox Live nabízí streamování, nahrávání a sociální funkce pro hry Xbox.",
-	"actionTip": "Centrum oznámení je centrálním místem pro oznámení a dlaždice pro rychlé akce,
-třaba Wi-Fi, Bluetooth, atd.",
-	"autoUpdatesTip": "Zakáže automatické stahování a instalaci aktualizací systému Windows.
-Místo toho se zobrazí oznámení o dostupnosti nových aktualizací.
-Zakáže také službu Optimalizace doručení.",
-	"driversTip": "Užitečné, když služba Windows Update neustále nahrazuje správně
-fungující ovladač vadným.",
-	"telemetryServicesTip": "Telemetrické služby sledují a zaznamenávají údaje o používání a zasílají zpětnou vazbu
-Microsoftu k analýze.",
-	"privacyTip": "Dodatečná vylepšení ochrany osobních údajů, která zakazují:
-
-- Biometrické údaje
-- Geolokaci
-- Sdílení aplikací napříč zařízeními
-- Textový záznamník
-- Diagnostiku",
-	"ccTip": "Cloudová schránka sdílí data schránky ve všech vašich zařízeních.
-Umožňuje kopírovat na jednom zařízení a vkládat na jiném.
-Vyžaduje přihlášení k účtu Microsoft.",
-	"cortanaTip": "Cortana je virtuální asistentka založená na umělé inteligenci.
-
-- Vypne Cortanu.
-- Zakáže webové vyhledávání v nabídce Start
-- Zabrání uchovávání historie vyhledávání",
-	"sensorTip": "Služby, které spravují funkce senzorů,
-jako je automatické otáčení, automatický jas atd..
-Užitečné pouze pro tablety nebo zařízení s dotykovou obrazovkou.",
+	"actionTip": "Centrum oznámení je centrálním místem pro oznámení a dlaždice pro rychlé akce,\r\ntřaba Wi-Fi, Bluetooth, atd.",
+	"autoUpdatesTip": "Zakáže automatické stahování a instalaci aktualizací systému Windows.\r\nMísto toho se zobrazí oznámení o dostupnosti nových aktualizací.\r\nZakáže také službu Optimalizace doručení.",
+	"driversTip": "Užitečné, když služba Windows Update neustále nahrazuje správně\r\nfungující ovladač vadným.",
+	"telemetryServicesTip": "Telemetrické služby sledují a zaznamenávají údaje o používání a zasílají zpětnou vazbu\r\nMicrosoftu k analýze.",
+	"privacyTip": "Dodatečná vylepšení ochrany osobních údajů, která zakazují:\r\n\r\n- Biometrické údaje\r\n- Geolokaci\r\n- Sdílení aplikací napříč zařízeními\r\n- Textový záznamník\r\n- Diagnostiku",
+	"ccTip": "Cloudová schránka sdílí data schránky ve všech vašich zařízeních.\r\nUmožňuje kopírovat na jednom zařízení a vkládat na jiném.\r\nVyžaduje přihlášení k účtu Microsoft.",
+	"cortanaTip": "Cortana je virtuální asistentka založená na umělé inteligenci.\r\n\r\n- Vypne Cortanu.\r\n- Zakáže webové vyhledávání v nabídce Start\r\n- Zabrání uchovávání historie vyhledávání",
+	"sensorTip": "Služby, které spravují funkce senzorů,\r\njako je automatické otáčení, automatický jas atd..\r\nUžitečné pouze pro tablety nebo zařízení s dotykovou obrazovkou.",
 	"castTip": "Odstraňuje možnost sdílení mediálního obsahu pravým tlačítkem myši do zařízení Miracast.",
 	"gameBarTip": "Herní panel je nabídka rychlého přístupu k herním službám Xboxu.",
-	"insiderTip": "Program Windows Insider umožňuje vyzkoušet nejnovější funkce
-ještě před jejich zveřejněním.
-Je považována za zbytečnou službu pro uživatele, kteří se jí nechtějí účastnit.",
+	"insiderTip": "Program Windows Insider umožňuje vyzkoušet nejnovější funkce\r\nještě před jejich zveřejněním.\r\nJe považována za zbytečnou službu pro uživatele, kteří se jí nechtějí účastnit.",
 	"tpmTip": "Obchází požadavky na Secure Boot a TPM 2.0 a umožňuje upgrade na Windows 11.",
 	"leftTaskbarTip": "Zarovná ikony hlavního panelu doleva.",
 	"snapAssistTip": "Zakáže funkci Snap Assist Flyout při najetí na tlačítka maximalizace.",
@@ -424,18 +377,15 @@ Je považována za zbytečnou službu pro uživatele, kteří se jí nechtějí 
 	"hibernateTip": "Zakáže funkci hibernace systému Windows.",
 	"smb1Sw": "Zakázat protokol SMBv1",
 	"smb2Sw": "Zakázat protokol SMBv2",
-	"smbTip": "Protokol SMB{v} je zodpovědný za sdílení souborů mezi počítači se systémem Windows.
-	Byl nahrazen SMBv3, který je bezpečnější.",
+	"smbTip": "Protokol SMB{v} je zodpovědný za sdílení souborů mezi počítači se systémem Windows.\r\n\tByl nahrazen SMBv3, který je bezpečnější.",
 	"smb2Warning": "Zakázání SMBv2 zakáže také SMBv3, protože obě verze používají stejný zásobník protokolů.",
 	"ntfsStampSw": "Zakázat časové razítko NTFS",
-	"ntfsStampTip": "Označuje razítko posledního přístupu k souboru.
-	Jeho zakázáním můžete snížit I/O operace na discích.",
+	"ntfsStampTip": "Označuje razítko posledního přístupu k souboru.\r\n\tJeho zakázáním můžete snížit I/O operace na discích.",
 	"autoStartToggle": "Začněte s Windows",
 	"nvidiaTelemetrySw": "Zakázat telemetrii NVIDIA",
 	"dnsTitle": "Rychlá změna serveru DNS",
 	"vbsSw": "Zakázat zabezpečení založené na virtualizaci",
-	"vbsTip": "Funkce jádra, která zabraňuje vkládání škodlivých ovladačů do procesů.
-Má to negativní vliv na výkon.",
+	"vbsTip": "Funkce jádra, která zabraňuje vkládání škodlivých ovladačů do procesů.\r\nMá to negativní vliv na výkon.",
 	"winSearchSw": "Zakázat vyhledávání",
 	"winSearchTip": "Zakáže vyhledávací službu systému Windows.",
 	"storeUpdatesSw": "Zakázat aktualizace Microsoft Store",

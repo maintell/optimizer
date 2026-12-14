@@ -18,7 +18,7 @@ Welcome to Optimizer, an advanced configuration utility designed to enhance your
 <h2> 🏗️ Key Features:</h2> 
 </center>
 
-- Full multilingual support (24 languages available)
+- Full multilingual support (28 languages available)
 - Enhance system and network performance
 - Disable unnecessary Windows services
 - Turn off Windows telemetry, Cortana, and more
@@ -96,6 +96,20 @@ Learn about our security measures in the [Security Policy](https://github.com/he
 - Can run on Windows Server 2008, 2012, 2016, 2019, 2022 using `/unsafe` switch
 
 <center>
+<h2> 🔧 Building from source</h2>
+</center>
+
+- Requires Visual Studio 2022 (or Build Tools) with the .NET Framework 4.8 targeting pack
+- `dotnet build` cannot build this solution, because the project uses a `Shell32` COM reference that only the .NET Framework MSBuild can resolve
+
+```powershell
+nuget restore .\Optimizer.sln
+msbuild .\Optimizer.sln /t:Rebuild /m /p:Configuration=Release "/p:Platform=Any CPU"
+```
+
+The executable is written to `bin\release\Optimizer.exe`.
+
+<center>
 <h2> ☕ Buy me a delicious espresso</h2>
 </center>
 
@@ -145,6 +159,8 @@ We'd like to extend our gratitude to the following contributors for their transl
 - Bulgarian
 - Indonesian: ftrsndrya
 - Croatian: zZan54
+- Urdu
+- Vietnamese
 
 <center>
 <h2> ❤️ Contribute with a translation</h2>

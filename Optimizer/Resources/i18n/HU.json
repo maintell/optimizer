@@ -317,92 +317,45 @@
 	"virtualAdapters": "Virtuális adapterek",
 	"keyboards": "Billentyűzetek",
 	"pointings": "Mutatóeszközök",
-	"performanceTip": "Belső Windows-beállítások gyűjteménye a teljesítmény optimalizálása érdekében.
-	Teljesen kockázatmentes az alkalmazása.
-
-	- Csökkenti a várakozási időt a nem reagáló folyamatok leállítása előtt.
-	- Csökkenti a menü megjelenítésének késleltetési idejét.
-	- Letiltja az alacsony lemezterület ellenőrzéséről szóló értesítést
-	- Letiltja a shake-to-minimize funkciót
-	- Mindig megmutatja a fájlkiterjesztéseket
-	- Megjeleníti a rejtett fájlokat",
-	"networkTip": "A Windows olyan hálózati szabályozási mechanizmust valósít meg, amely korlátozza
-	hálózati forgalom multimédiás alkalmazások futtatásakor. Ez is csökkentheti a hálózatot
-	teljesítmény online játékok közben.",
-	"smartScreenTip": "A SmartScreen automatikusan átvizsgálja a fájlokat, letöltéseket és webhelyeket, blokkolva
-	már ismert veszélyes tartalomat, és figyelmeztet, mielőtt futtatná őket.",
-	"systemRestoreTip": "A rendszer-visszaállítás egy olyan szolgáltatás, amely lehetővé teszi a Windows állapotának visszaállítását
-	egy előzőhöz, hogy helyreálljon a meghibásodások vagy egyéb problémák után.",
+	"performanceTip": "Belső Windows-beállítások gyűjteménye a teljesítmény optimalizálása érdekében.\r\n\tTeljesen kockázatmentes az alkalmazása.\r\n\r\n\t- Csökkenti a várakozási időt a nem reagáló folyamatok leállítása előtt.\r\n\t- Csökkenti a menü megjelenítésének késleltetési idejét.\r\n\t- Letiltja az alacsony lemezterület ellenőrzéséről szóló értesítést\r\n\t- Letiltja a shake-to-minimize funkciót\r\n\t- Mindig megmutatja a fájlkiterjesztéseket\r\n\t- Megjeleníti a rejtett fájlokat",
+	"networkTip": "A Windows olyan hálózati szabályozási mechanizmust valósít meg, amely korlátozza\r\n\thálózati forgalom multimédiás alkalmazások futtatásakor. Ez is csökkentheti a hálózatot\r\n\tteljesítmény online játékok közben.",
+	"smartScreenTip": "A SmartScreen automatikusan átvizsgálja a fájlokat, letöltéseket és webhelyeket, blokkolva\r\n\tmár ismert veszélyes tartalomat, és figyelmeztet, mielőtt futtatná őket.",
+	"systemRestoreTip": "A rendszer-visszaállítás egy olyan szolgáltatás, amely lehetővé teszi a Windows állapotának visszaállítását\r\n\tegy előzőhöz, hogy helyreálljon a meghibásodások vagy egyéb problémák után.",
 	"reportingTip": "A hibajelentés összegyűjti az alkalmazások összeomlását és a hibákat, és elküldi a Microsoftnak.",
 	"defenderTelemetryTip": "Letiltja a MAPS-jelentéseket, a fájlminták beküldését és a kártevő-eltávolító eszköz fertőzési jelentéseit, valamint az első észleléskori blokkolást és a potenciálisan kéretlen alkalmazások elleni védelmet. Ezzel egyes felhőalapú védelmi funkciók csökkennek.",
-	"telemetryTasksTip": "A telemetriai szolgáltatások időszakonként használati és teljesítményadatokat küldenek a Microsoftnak,
-	a jövőbeni fejlesztés érdekében.",
-	"officeTelemetryTip": "Az irodai telemetria rendszeresen küld használati és
-	teljesítményadatokat a Microsoftnak a jövőbeni fejlesztés érdekében.",
+	"telemetryTasksTip": "A telemetriai szolgáltatások időszakonként használati és teljesítményadatokat küldenek a Microsoftnak,\r\n\ta jövőbeni fejlesztés érdekében.",
+	"officeTelemetryTip": "Az irodai telemetria rendszeresen küld használati és\r\n\tteljesítményadatokat a Microsoftnak a jövőbeni fejlesztés érdekében.",
 	"ffTelemetryTip": "Letiltja a Mozilla Firefox telemetriai és adatjelentési szolgáltatásokat.",
 	"vsTip": "Letiltja a Visual Studio telemetriai és visszajelzési szolgáltatásait, beleértve az SQM klienst.",
 	"chromeTelemetryTip": "Letiltja a Google Chrome telemetriai és szoftveres jelentési eszközét (közismerten magas CPU-használatot okoz).",
 	"printTip": "A nyomtatási szolgáltatás felelős a nyomtatók észleléséért, telepítéséért és használatáért.",
 	"faxTip": "A faxszolgáltatás a faxok küldéséért és fogadásáért felelős.",
 	"mediaSharingTip": "A Media Player Sharing otthoni médiamegosztást biztosít a Windows Media Player számára.",
-	"stickyTip": "A ragadós kulcsok egy kisegítő szolgáltatás, amely segít a Windows-felhasználóknak
-	testi fogyatékosságok, amelyek csökkentik a kapcsolódó mozgásfajtát
-	ismétlődő megerőltetési sérülés.",
-	"homegroupTip": "A HomeGroup egy olyan szolgáltatás, amely lehetővé teszi a fájlok megosztását
-	otthoni hálózaton a Windows Intéző segítségével.",
-	"superfetchTip": "A Superfetch előtölti a gyakran használt alkalmazásokat a RAM-ba, ami magas lemezhasználatot okoz,
-	különösen a merevlemezeken.",
+	"stickyTip": "A ragadós kulcsok egy kisegítő szolgáltatás, amely segít a Windows-felhasználóknak\r\n\ttesti fogyatékosságok, amelyek csökkentik a kapcsolódó mozgásfajtát\r\n\tismétlődő megerőltetési sérülés.",
+	"homegroupTip": "A HomeGroup egy olyan szolgáltatás, amely lehetővé teszi a fájlok megosztását\r\n\totthoni hálózaton a Windows Intéző segítségével.",
+	"superfetchTip": "A Superfetch előtölti a gyakran használt alkalmazásokat a RAM-ba, ami magas lemezhasználatot okoz,\r\n\tkülönösen a merevlemezeken.",
 	"compatTip": "A kompatibilitási asszisztens szolgáltatás felismeri a régebbi programok ismert kompatibilitási problémáit.",
 	"disableOneDriveTip": "Letiltja a OneDrive felhőalapú tárolás integrációját.",
 	"oldMixerTip": "Visszaállítja a klasszikus hangerőkeverő vezérlőpultját.",
-	"oldExplorerTip": "- Letiltja a gyorselérési előzményeket
-	- A File Explorer alapértelmezett nézetét erre a számítógépre állítja
-	- Letiltja a legutóbbi fájlokat
-	- Eltávolítja a keresést, a feladatot és az időjárást a tálcáról
-	- Letiltja a Fájlelőzményeket",
+	"oldExplorerTip": "- Letiltja a gyorselérési előzményeket\r\n\t- A File Explorer alapértelmezett nézetét erre a számítógépre állítja\r\n\t- Letiltja a legutóbbi fájlokat\r\n\t- Eltávolítja a keresést, a feladatot és az időjárást a tálcáról\r\n\t- Letiltja a Fájlelőzményeket",
 	"adsTip": "Megakadályozza a hirdetések megjelenését a Start menüben.",
 	"uODTip": "Teljesen eltávolítja a OneDrive felhőalapú tárolási integrációt.",
 	"peopleTip": "A Saját emberek egy új funkció, amely a legutóbbi névjegyeket mutatja a tálcán.",
 	"longPathsTip": "Eltávolítja a maximális elérési úthosszra vonatkozó 256 karakteres korlátozást.",
 	"inkTip": "A Windows Ink támogatja a digitális tollakat a képernyőre való rajzoláshoz.",
-	"spellTip": "Csak az érintőbillentyűzet funkciói, például:
-
-	- Automatikus javítás
-	- Szöveges javaslatok
-	- Helyesírás-ellenőrzés",
+	"spellTip": "Csak az érintőbillentyűzet funkciói, például:\r\n\r\n\t- Automatikus javítás\r\n\t- Szöveges javaslatok\r\n\t- Helyesírás-ellenőrzés",
 	"xboxTip": "Az Xbox Live szolgáltatások streamelést, rögzítést és közösségi funkciókat kínálnak Xbox játékokhoz.",
-	"actionTip": "Az értesítési központ az értesítések és a gyorsművelet-csempék központi helye,
-	mint a Wi-Fi, Bluetooth stb.",
-	"autoUpdatesTip": "Letiltja a Windows frissítések automatikus letöltését és telepítését.
-	Ehelyett értesítés jelenik meg, ha új frissítések állnak rendelkezésre.
-	Ezenkívül letiltja a kézbesítés-optimalizálási szolgáltatást.",
-	"driversTip": "Hasznos, ha a Windows Update folyamatosan lecseréli a
-	megfelően működő drivert egy hibással.",
-	"telemetryServicesTip": "A telemetriai szolgáltatások nyomon követik és naplózzák a használati adatokat, visszajelzést küldenek
-	elemzés céljából a Microsoftnak.",
-	"privacyTip": "Extra adatvédelmi beállítások, amelyek letiltják a következőket:
-
-	- Biometrikus adatok
-	- Geolokáció
-	- Alkalmazások megosztása az eszközök között
-	- Szövegnaplózás
-	- Diagnosztika",
-	"ccTip": "A Cloud Clipboard megosztja a vágólap adatait az eszközökön.
-	Lehetővé teszi a másolást az egyik eszközre, és a beillesztést egy másikra.
-	Microsoft-fiókkal való bejelentkezés szükséges.",
-	"cortanaTip": "A Cortana egy virtuális AI-alapú asszisztens.
-
-	- Letiltja a Cortanát.
-	- Letiltja a webes keresést a Start menüben
-	- Megakadályozza a keresési előzmények megőrzését",
-	"sensorTip": "Az érzékelők működését kezelő szolgáltatások,
-	mint az automatikus forgatás, automatikus fényerő stb.
-	Csak táblagépeken vagy érintőképernyős eszközökön használható.",
+	"actionTip": "Az értesítési központ az értesítések és a gyorsművelet-csempék központi helye,\r\n\tmint a Wi-Fi, Bluetooth stb.",
+	"autoUpdatesTip": "Letiltja a Windows frissítések automatikus letöltését és telepítését.\r\n\tEhelyett értesítés jelenik meg, ha új frissítések állnak rendelkezésre.\r\n\tEzenkívül letiltja a kézbesítés-optimalizálási szolgáltatást.",
+	"driversTip": "Hasznos, ha a Windows Update folyamatosan lecseréli a\r\n\tmegfelően működő drivert egy hibással.",
+	"telemetryServicesTip": "A telemetriai szolgáltatások nyomon követik és naplózzák a használati adatokat, visszajelzést küldenek\r\n\telemzés céljából a Microsoftnak.",
+	"privacyTip": "Extra adatvédelmi beállítások, amelyek letiltják a következőket:\r\n\r\n\t- Biometrikus adatok\r\n\t- Geolokáció\r\n\t- Alkalmazások megosztása az eszközök között\r\n\t- Szövegnaplózás\r\n\t- Diagnosztika",
+	"ccTip": "A Cloud Clipboard megosztja a vágólap adatait az eszközökön.\r\n\tLehetővé teszi a másolást az egyik eszközre, és a beillesztést egy másikra.\r\n\tMicrosoft-fiókkal való bejelentkezés szükséges.",
+	"cortanaTip": "A Cortana egy virtuális AI-alapú asszisztens.\r\n\r\n\t- Letiltja a Cortanát.\r\n\t- Letiltja a webes keresést a Start menüben\r\n\t- Megakadályozza a keresési előzmények megőrzését",
+	"sensorTip": "Az érzékelők működését kezelő szolgáltatások,\r\n\tmint az automatikus forgatás, automatikus fényerő stb.\r\n\tCsak táblagépeken vagy érintőképernyős eszközökön használható.",
 	"castTip": "Eltávolítja a jobb gombbal történő kattintást a médiatartalom Miracast eszközökkel való megosztásához.",
 	"gameBarTip": "A Game Bar egy gyors hozzáférésű menü az Xbox játékszolgáltatásokhoz.",
-	"insiderTip": "A Windows Insider program lehetővé teszi a legújabb szolgáltatások kipróbálását
-	mielőtt nyilvánosságra hozzák őket.
-	Feleslegesnek azoknak a felhasználók számára, akik nem kívánnak részt venni benne.",
+	"insiderTip": "A Windows Insider program lehetővé teszi a legújabb szolgáltatások kipróbálását\r\n\tmielőtt nyilvánosságra hozzák őket.\r\n\tFeleslegesnek azoknak a felhasználók számára, akik nem kívánnak részt venni benne.",
 	"tpmTip": "Kikerüli a Secure Boot és a TPM 2.0 követelményeit, lehetővé téve a Windows 11-re való frissítést.",
 	"leftTaskbarTip": "A tálcaikonokat balra igazítja.",
 	"snapAssistTip": "Letiltja a Snap Assist Flyout funkciót, amikor a nagyítás gombokat lebegteti.",
@@ -422,18 +375,15 @@
 	"hibernateTip": "Letiltja a Windows hibernált funkcióját.",
 	"smb1Sw": "Az SMBv1 protokoll letiltása",
 	"smb2Sw": "Az SMBv2 protokoll letiltása",
-	"smbTip": "Az SMB{v} protokoll felelős a Windows számítógépek közötti fájlmegosztásért.
-	Lecserélték SMBv3-ra, ami biztonságosabb.",
+	"smbTip": "Az SMB{v} protokoll felelős a Windows számítógépek közötti fájlmegosztásért.\r\n\tLecserélték SMBv3-ra, ami biztonságosabb.",
 	"smb2Warning": "Az SMBv2 letiltása az SMBv3-at is letiltja, mivel ugyanazt a protokollvermet használják.",
 	"ntfsStampSw": "Az NTFS időbélyegző letiltása",
-	"ntfsStampTip": "A fájl utolsó elérési időpontjának bélyegzőjét jelzi.
-	Kikapcsolása csökkentheti a lemezeken végzett I/O műveleteket.",
+	"ntfsStampTip": "A fájl utolsó elérési időpontjának bélyegzőjét jelzi.\r\n\tKikapcsolása csökkentheti a lemezeken végzett I/O műveleteket.",
 	"autoStartToggle": "Kezdje a Windows rendszerrel",
 	"nvidiaTelemetrySw": "Az NVIDIA telemetria letiltása",
 	"dnsTitle": "DNS-kiszolgáló gyors cseréje",
 	"vbsSw": "Virtualizáció alapú biztonság kikapcsolása",
-	"vbsTip": "A kernel olyan funkciója, amely megakadályozza a kártékony driverek folyamatokba történő betöltését.
-	Ez negatív hatással van a teljesítményre.",
+	"vbsTip": "A kernel olyan funkciója, amely megakadályozza a kártékony driverek folyamatokba történő betöltését.\r\n\tEz negatív hatással van a teljesítményre.",
 	"winSearchSw": "Keresés letiltása",
 	"winSearchTip": "Letiltja a Windows keresőszolgáltatást.",
 	"storeUpdatesSw": "A Microsoft Store frissítéseinek letiltása",

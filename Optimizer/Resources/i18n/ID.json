@@ -191,7 +191,6 @@
 	"radioProgram": "Program",
 	"radioFolder": "Folder",
 	"radioLink": "Tautan",
-	"file radio": "Berkas",
 	"radioCommand": "Perintah",
 	"itemtoaddgroup": "Program yang akan ditambahkan",
 	"folderToAdd": "Folder yang akan ditambahkan",
@@ -269,7 +268,6 @@
 	"downloadDirInvalid": "Folder unduhan yang ditentukan tidak valid",
 	"no64Download": "64-bit tidak tersedia, mengunduh 32-bit",
 	"no32Download": "Tidak tersedia 32-bit, lewati",
-	"memasang": "Memasang",
 	"linkInvalid": "Tautan tidak valid lagi",
   	"noErrorsM": "Tidak ada kesalahan untuk ditampilkan!",
 	"hostNotFound": "Tidak dapat menemukan host",
@@ -313,98 +311,49 @@
 	"dev": "Periferal",
 	"vm": "Memori Virtual",
 	"drives": "Disk Drive",
-	"volume": "Partisi",
 	"opticals": "Drive Optik",
 	"removables": "Drive yang Dapat Dilepas",
 	"physicalAdapters": "Adaptor Fisik",
 	"virtualAdapters": "Adaptor Virtual",
-	"keyboard": "Keyboard",
 	"pointings": "Perangkat Penunjuk",
-	"PerformanceTip": "Kumpulan pengaturan internal Windows untuk mengoptimalkan kinerja.
-Benar-benar aman untuk diterapkan.
--Mengurangi waktu tunggu sebelum mematikan proses yang tidak responsif.
--Mengurangi waktu tunda tampilan menu.
--Menonaktifkan pemberitahuan pemeriksaan ruang disk rendah
--Menonaktifkan fitur goyang untuk meminimalkan
--Selalu menampilkan ekstensi file
--Menampilkan file tersembunyi",
-	"networkTip": "Windows menerapkan mekanisme pembatasan jaringan yang akan membatasi
-lalu lintas jaringan saat menjalankan aplikasi multimedia. Hal ini juga dapat mengurangi jaringan
-performa saat bermain game online.",
-	"smartScreenTip": "SmartScreen secara otomatis memindai file, unduhan, dan situs web, memblokir
-konten berbahaya yang sudah diketahui dan memperingatkan Anda sebelum menjalankannya.",
-	"systemRestoreTip": "System Kembalikan adalah fitur yang memungkinkan untuk mengembalikan status Windows
-ke yang sebelumnya untuk memulihkan malfungsi atau masalah lainnya.",
+	"networkTip": "Windows menerapkan mekanisme pembatasan jaringan yang akan membatasi\r\nlalu lintas jaringan saat menjalankan aplikasi multimedia. Hal ini juga dapat mengurangi jaringan\r\nperforma saat bermain game online.",
+	"smartScreenTip": "SmartScreen secara otomatis memindai file, unduhan, dan situs web, memblokir\r\nkonten berbahaya yang sudah diketahui dan memperingatkan Anda sebelum menjalankannya.",
+	"systemRestoreTip": "System Kembalikan adalah fitur yang memungkinkan untuk mengembalikan status Windows\r\nke yang sebelumnya untuk memulihkan malfungsi atau masalah lainnya.",
  	"reportingTip": "Pelaporan Kesalahan mengumpulkan kerusakan dan kesalahan aplikasi dan mengirimkannya ke Microsoft.",
 	"defenderTelemetryTip": "Menonaktifkan pelaporan MAPS, pengiriman sampel file, dan pelaporan infeksi Alat Penghapus Perangkat Lunak Berbahaya, serta Block at First Sight dan perlindungan aplikasi yang mungkin tidak diinginkan. Perubahan ini mengurangi beberapa perlindungan berbasis cloud.",
-	"telemetryTasksTip": "Layanan telemetri mengirimkan data penggunaan dan kinerja secara berkala ke Microsoft,
-untuk perbaikan di masa depan.",
-	"officeTelemetryTip": "Telemetri kantor mengirimkan penggunaan dan
-data kinerja ke Microsoft, untuk perbaikan di masa mendatang.",
+	"telemetryTasksTip": "Layanan telemetri mengirimkan data penggunaan dan kinerja secara berkala ke Microsoft,\r\nuntuk perbaikan di masa depan.",
+	"officeTelemetryTip": "Telemetri kantor mengirimkan penggunaan dan\r\ndata kinerja ke Microsoft, untuk perbaikan di masa mendatang.",
 	"ffTelemetryTip": "Menonaktifkan layanan telemetri dan pelaporan data Mozilla Firefox.",
   	"vsTip": "Menonaktifkan fitur telemetri dan umpan balik Visual Studio, termasuk klien SQM.",
 	"chromeTelemetryTip": "Menonaktifkan telemetri Google Chrome dan alat pelaporan perangkat lunak (terkenal menyebabkan penggunaan CPU yang tinggi)",
 	"printTip": "Layanan pencetakan bertanggung jawab untuk mendeteksi, menginstal dan memanfaatkan printer.",
 	"faxTip": "Layanan faks bertanggung jawab untuk mengirim dan menerima faks.",
 	"mediaSharingTip": "Berbagi Media Player menyediakan berbagi media rumah untuk Windows Media Player.",
-  	"stickyTip": "Sticky Keys adalah fitur aksesibilitas untuk membantu pengguna Windows
-cacat fisik mengurangi jenis gerakan yang terkait dengannya 
-cedera regangan berulang.",
-	"homegroupTip": "HomeGroup adalah fitur yang memungkinkan untuk berbagi file
-di jaringan rumah menggunakan Windows Explorer.",
-	"superfetchTip": "Superfetch memuat aplikasi yang umum digunakan ke RAM, menyebabkan penggunaan disk yang tinggi,
-terutama pada HDD.",
+  	"stickyTip": "Sticky Keys adalah fitur aksesibilitas untuk membantu pengguna Windows\r\ncacat fisik mengurangi jenis gerakan yang terkait dengannya \r\ncedera regangan berulang.",
+	"homegroupTip": "HomeGroup adalah fitur yang memungkinkan untuk berbagi file\r\ndi jaringan rumah menggunakan Windows Explorer.",
+	"superfetchTip": "Superfetch memuat aplikasi yang umum digunakan ke RAM, menyebabkan penggunaan disk yang tinggi,\r\nterutama pada HDD.",
 	"compatTip": "Layanan Asisten Kompatibilitas mendeteksi masalah kompatibilitas yang diketahui pada program lama.",
 	"disableOneDriveTip": "Menonaktifkan integrasi penyimpanan cloud OneDrive.",
 	"oldMixerTip": "Memulihkan panel kontrol pengaduk volume klasik.",
-	"oldExplorerTip": "-Menonaktifkan riwayat Akses Cepat
--Mengatur tampilan default File Explorer ke PC ini
--Menonaktifkan file terbaru
--Menghapus Pencarian, Tugas, dan Cuaca dari bilah tugas
--Menonaktifkan Riwayat File",
+	"oldExplorerTip": "-Menonaktifkan riwayat Akses Cepat\r\n-Mengatur tampilan default File Explorer ke PC ini\r\n-Menonaktifkan file terbaru\r\n-Menghapus Pencarian, Tugas, dan Cuaca dari bilah tugas\r\n-Menonaktifkan Riwayat File",
   	"adsTip": "Mencegah iklan muncul di Menu Mulai.",
 	"uODTip": "Sepenuhnya menghapus integrasi penyimpanan cloud OneDrive.",
 	"peopleTip": "Orang Saya adalah fitur baru yang menampilkan kontak terkini di bilah tugas.",
 	"longPathsTip": "Menghapus batasan panjang jalur maksimum 256 karakter.",
 	"inkTip": "Windows Ink menyediakan dukungan untuk pena digital, untuk menggambar di layar.",
-	"spellTip": "Fitur khusus keyboard sentuh seperti:
-
--Koreksi otomatis
--Saran teks
--Cek ejaan",
+	"spellTip": "Fitur khusus keyboard sentuh seperti:\r\n\r\n-Koreksi otomatis\r\n-Saran teks\r\n-Cek ejaan",
 	"xboxTip": "Layanan Xbox Live menawarkan fitur streaming, perekaman, dan sosial untuk game Xbox.",
-	"actionTip": "Pusat Notifikasi adalah tempat terpusat untuk notifikasi dan ubin tindakan cepat,
-seperti Wi-Fi, Bluetooth, dll.",
-	"autoUpdatesTip": "Menonaktifkan pengunduhan otomatis dan pemasangan pembaruan Windows.
-Sebaliknya, ada pemberitahuan ketika pembaruan baru tersedia.
-Ini juga menonaktifkan layanan Pengoptimalan Pengiriman.",
-    	"driversTip": "Berguna ketika Pembaruan Windows terus-menerus menggantikan yang benar
-driver yang berfungsi dengan yang rusak.",
-	"telemetryServicesTip": "Layanan telemetri melacak dan mencatat data penggunaan yang mengirimkan umpan balik
-untuk analisis ke Microsoft.",
-	"privacyTip": "Perubahan privasi ekstra menonaktifkan hal berikut:
-
--Biometrik
--Geolokasi
--Bagikan aplikasi antar perangkat
--Pencatat teks
--Diagnostik",
-	"ccTip": "Cloud Clipboard membagikan data clipboard ke seluruh perangkat Anda.
-Memungkinkan untuk menyalin di satu perangkat dan menempelkannya di perangkat lain.
-Memerlukan masuk akun Microsoft.",
-	"cortanaTip": "Cortana adalah asisten virtual berbasis AI.
-
--Menonaktifkan Cortana.
--Menonaktifkan pencarian web di Start Menu
--Mencegah menyimpan riwayat pencarian",
-	"sensorTip": "Layanan yang mengelola fungsionalitas sensor,
-seperti rotasi otomatis, kecerahan otomatis, dll.
-Hanya berguna untuk tablet atau perangkat dengan layar sentuh.",
+	"actionTip": "Pusat Notifikasi adalah tempat terpusat untuk notifikasi dan ubin tindakan cepat,\r\nseperti Wi-Fi, Bluetooth, dll.",
+	"autoUpdatesTip": "Menonaktifkan pengunduhan otomatis dan pemasangan pembaruan Windows.\r\nSebaliknya, ada pemberitahuan ketika pembaruan baru tersedia.\r\nIni juga menonaktifkan layanan Pengoptimalan Pengiriman.",
+    	"driversTip": "Berguna ketika Pembaruan Windows terus-menerus menggantikan yang benar\r\ndriver yang berfungsi dengan yang rusak.",
+	"telemetryServicesTip": "Layanan telemetri melacak dan mencatat data penggunaan yang mengirimkan umpan balik\r\nuntuk analisis ke Microsoft.",
+	"privacyTip": "Perubahan privasi ekstra menonaktifkan hal berikut:\r\n\r\n-Biometrik\r\n-Geolokasi\r\n-Bagikan aplikasi antar perangkat\r\n-Pencatat teks\r\n-Diagnostik",
+	"ccTip": "Cloud Clipboard membagikan data clipboard ke seluruh perangkat Anda.\r\nMemungkinkan untuk menyalin di satu perangkat dan menempelkannya di perangkat lain.\r\nMemerlukan masuk akun Microsoft.",
+	"cortanaTip": "Cortana adalah asisten virtual berbasis AI.\r\n\r\n-Menonaktifkan Cortana.\r\n-Menonaktifkan pencarian web di Start Menu\r\n-Mencegah menyimpan riwayat pencarian",
+	"sensorTip": "Layanan yang mengelola fungsionalitas sensor,\r\nseperti rotasi otomatis, kecerahan otomatis, dll.\r\nHanya berguna untuk tablet atau perangkat dengan layar sentuh.",
   	"castTip": "Menghapus klik kanan untuk berbagi konten media ke perangkat Miracast.",
 	"gameBarTip": "Game Bar adalah menu akses cepat untuk layanan game Xbox.",
-	"insiderTip": "Program Windows Insider memungkinkan Anda menguji fitur-fitur terbaru
-sebelum dirilis ke publik.
-Ini dianggap sebagai layanan yang tidak perlu bagi pengguna yang tidak ingin berpartisipasi.",
+	"insiderTip": "Program Windows Insider memungkinkan Anda menguji fitur-fitur terbaru\r\nsebelum dirilis ke publik.\r\nIni dianggap sebagai layanan yang tidak perlu bagi pengguna yang tidak ingin berpartisipasi.",
 	"storeUpdatesSw": "Nonaktifkan Pembaruan Microsoft Store",
 	"storeUpdatesTip": "Menonaktifkan fungsionalitas pembaruan otomatis Microsoft Store.",
   	"tpmTip": "Melewati persyaratan Boot Aman dan TPM 2.0, memungkinkan peningkatan ke Windows 11.",
@@ -425,18 +374,15 @@ Ini dianggap sebagai layanan yang tidak perlu bagi pengguna yang tidak ingin ber
 	"hibernateTip": "Menonaktifkan fitur hibernasi Windows.",
 	"smb1Sw": "Nonaktifkan Protokol SMBv1",
 	"smb2Sw": "Nonaktifkan Protokol SMBv2",
-	"smbTip": "Protokol SMB{v} bertanggung jawab untuk berbagi file antar komputer Windows.
-Telah diganti dengan SMBv3, yang lebih aman.",
+	"smbTip": "Protokol SMB{v} bertanggung jawab untuk berbagi file antar komputer Windows.\r\nTelah diganti dengan SMBv3, yang lebih aman.",
 	"smb2Warning": "Menonaktifkan SMBv2 juga menonaktifkan SMBv3 karena keduanya menggunakan tumpukan protokol yang sama.",
 	"ntfsStampSw": "Nonaktifkan Stempel Waktu NTFS",
-	"ntfsStampTip": "Menunjukkan stempel file yang terakhir kali diakses.
-Menonaktifkannya dapat mengurangi operasi I/O pada disk.",
+	"ntfsStampTip": "Menunjukkan stempel file yang terakhir kali diakses.\r\nMenonaktifkannya dapat mengurangi operasi I/O pada disk.",
 	"autoStartToggle": "Mulai dengan Windows",
 	"nvidiaTelemetrySw": "Nonaktifkan Telemetri NVIDIA",
 	"dnsTitle": "Ubah server DNS dengan cepat",
 	"vbsSw": "Nonaktifkan Keamanan Berbasis Virtualisasi",
-  	"vbsTip": "Fitur kernel yang mencegah injeksi driver berbahaya ke dalam proses.
-Ini berdampak negatif pada kinerja.",
+  	"vbsTip": "Fitur kernel yang mencegah injeksi driver berbahaya ke dalam proses.\r\nIni berdampak negatif pada kinerja.",
 	"winSearchSw": "Nonaktifkan Pencarian",
 	"winSearchTip": "Menonaktifkan layanan pencarian Windows.",
 	"btnRestoreUwp": "Kembalikan semua UWP",
@@ -478,15 +424,7 @@ Ini berdampak negatif pada kinerja.",
 	"installing": "Menginstal",
 	"volumes": "Partisi",
 	"keyboards": "Papan ketik",
-	"performanceTip": "Kumpulan pengaturan internal Windows untuk mengoptimalkan kinerja.
-Benar-benar aman untuk diterapkan.
-
-- Mengurangi waktu tunggu sebelum mematikan proses yang tidak responsif.
-- Mengurangi waktu tunda tampilan menu.
-- Menonaktifkan pemberitahuan pemeriksaan ruang disk rendah
-- Menonaktifkan fitur goyang untuk meminimalkan
-- Selalu menampilkan ekstensi file
-- Menampilkan file tersembunyi",
+	"performanceTip": "Kumpulan pengaturan internal Windows untuk mengoptimalkan kinerja.\r\nBenar-benar aman untuk diterapkan.\r\n\r\n- Mengurangi waktu tunggu sebelum mematikan proses yang tidak responsif.\r\n- Mengurangi waktu tunda tampilan menu.\r\n- Menonaktifkan pemberitahuan pemeriksaan ruang disk rendah\r\n- Menonaktifkan fitur goyang untuk meminimalkan\r\n- Selalu menampilkan ekstensi file\r\n- Menampilkan file tersembunyi",
 	"label24": "Editor Variabel Sistem",
 	"label23": "Jalur variabel sistem baru:",
 	"button3": "Tambahkan",

@@ -311,41 +311,23 @@
 	"virtualAdapters": "Adattatori virtuali",
 	"keyboards": "Tastiere",
 	"pointings": "Dispositivi di puntamento",
-	"performanceTip": "Raccolta di impostazioni interne di Windows per migliorare le performance.
-Sicura da applicare.
-
-- Riduce il tempo di attesa prima di terminare un processo che non risponde.
-- Riduce la latenza per mostrare il menu.
-- Disabilita la notifica per poco spazio disponibile su disco.
-- Disabilita la funzionalità \"scuoti per ridurre ad icona\".
-- Mostra sempre estensioni file.
-- Mostra file nascosti.",
-	"networkTip": "Windows implementa un meccanismo di rallentamento
-della rete che limiterà il traffico di
-rete durante l'esecuzione di app multimediali. 
-Può anche ridurre le prestazioni di rete mentre si gioca online.",
-	"smartScreenTip": "SmartScreen scansiona automaticamente file, download e siti, bloccando
-contenuti pericolosi già conosciuti e avvisa l'utente prima che vengano avviati.",
-	"systemRestoreTip": "Il ripristino di sistema è una funzionalità che permette di ripristinare uno stato precedente
-di Windows per ovviare a problemi e malfunzionamenti.",
+	"performanceTip": "Raccolta di impostazioni interne di Windows per migliorare le performance.\r\nSicura da applicare.\r\n\r\n- Riduce il tempo di attesa prima di terminare un processo che non risponde.\r\n- Riduce la latenza per mostrare il menu.\r\n- Disabilita la notifica per poco spazio disponibile su disco.\r\n- Disabilita la funzionalità \"scuoti per ridurre ad icona\".\r\n- Mostra sempre estensioni file.\r\n- Mostra file nascosti.",
+	"networkTip": "Windows implementa un meccanismo di rallentamento\r\ndella rete che limiterà il traffico di\r\nrete durante l'esecuzione di app multimediali. \r\nPuò anche ridurre le prestazioni di rete mentre si gioca online.",
+	"smartScreenTip": "SmartScreen scansiona automaticamente file, download e siti, bloccando\r\ncontenuti pericolosi già conosciuti e avvisa l'utente prima che vengano avviati.",
+	"systemRestoreTip": "Il ripristino di sistema è una funzionalità che permette di ripristinare uno stato precedente\r\ndi Windows per ovviare a problemi e malfunzionamenti.",
 	"reportingTip": "La segnalazione errori colleziona i dati dei crash delle app e gli errori e li invia a Microsoft.",
 	"defenderTelemetryTip": "Disabilita la segnalazione MAPS, l’invio di campioni di file e le segnalazioni di infezione dello Strumento di rimozione malware, oltre a Block at First Sight e alla protezione dalle applicazioni potenzialmente indesiderate. Queste modifiche riducono alcune protezioni cloud.",
 	"telemetryTasksTip": "I servizi di telemetria inviano periodicamente dai di uso e performance a Microsoft, per futuri miglioramenti.",
-	"officeTelemetryTip": "La telemetria di Office invia periodicamente dati di uso e
-performance a Microsoft, per futuri miglioramenti.",
+	"officeTelemetryTip": "La telemetria di Office invia periodicamente dati di uso e\r\nperformance a Microsoft, per futuri miglioramenti.",
 	"ffTelemetryTip": "Disabilita i servizi di telemetria e report dei dati di Firefox.",
 	"vsTip": "Disabilita le funzionalita di telemetria e feedback di Visual Studio.",
-	"chromeTelemetryTip": "Disabilita la telemetria di Chrome e lo strumento
-di segnalazione del software (noto per causare un utilizzo elevato della CPU).",
+	"chromeTelemetryTip": "Disabilita la telemetria di Chrome e lo strumento\r\ndi segnalazione del software (noto per causare un utilizzo elevato della CPU).",
 	"printTip": "Il servizio stampa è responsabile del rilevamento, installazione e utilizzo delle stampanti.",
 	"faxTip": "Il servizio fax è responsabile dell'invio e ricezione dei fax.",
 	"mediaSharingTip": "La condivisione Media Player fornisce condivisione media per Windows Media Player.",
-	"stickyTip": "I tasti permanenti sono una funzionalità di accessibilità per aiutare gli utenti con
-disabilità fisiche a ridurre i movimenti che causano danni ripetuti ai tendini.",
-	"homegroupTip": "Il gruppo Home è una funzionalità che permette di condividere file
-su una rete domestica utilizzando Windows Explorer.",
-	"superfetchTip": "Superfetch precarica le app comunemente più usate nella RAM, causando un alto uso del disco,
-soprattutto su hard disk.",
+	"stickyTip": "I tasti permanenti sono una funzionalità di accessibilità per aiutare gli utenti con\r\ndisabilità fisiche a ridurre i movimenti che causano danni ripetuti ai tendini.",
+	"homegroupTip": "Il gruppo Home è una funzionalità che permette di condividere file\r\nsu una rete domestica utilizzando Windows Explorer.",
+	"superfetchTip": "Superfetch precarica le app comunemente più usate nella RAM, causando un alto uso del disco,\r\nsoprattutto su hard disk.",
 	"compatTip": "Il servizio Assistente Compatibilità rileva i problemi di compatibilità noti in programmi più vecchi.",
 	"disableOneDriveTip": "Disabilita l'integrazione cloud-storage OneDrive.",
 	"oldMixerTip": "Restores the classic volume mixer control panel.",
@@ -355,43 +337,19 @@ soprattutto su hard disk.",
 	"peopleTip": "Persone è una nuova funzionalità che mostra i contatti recenti nella barra delle applicazioni.",
 	"longPathsTip": "Rimuove la limitazione di lunghezza per i percorsi dei file di 256 caratteri.",
 	"inkTip": "Windows Ink fornisce il supporto alle penne e al disegno su schermo.",
-	"spellTip": "Funzionalità solo per tastiera touch come:
-
-- Correzione automatica
-- Suggermineti di scrittura
-- Controllo ortografia",
+	"spellTip": "Funzionalità solo per tastiera touch come:\r\n\r\n- Correzione automatica\r\n- Suggermineti di scrittura\r\n- Controllo ortografia",
 	"xboxTip": "I servizi Xbox Live offrono streaming, registrazione e integrazioni social per giochi Xbox.",
 	"actionTip": "Il centro notifiche è il centro nevralgico per le notifiche e le azioni rapide come Wi-Fi, Bluetooth e altro.",
-	"autoUpdatesTip": "Disabilita il download e l'installazione automatici degli aggiornamenti di Windows Update.
-Invece, mostra una notifica quando gli aggiornamenti sono disponibili.
-Disabilita inoltre il servizio Ottimizzazione Recapito.",
-	"driversTip": "Utile quando Windows Update rimpiazza costantemente un driver funzionante
-con uno che non funziona.",
-	"telemetryServicesTip": "I servizi di Telemetria tracciano e fanno logging dei dati di utilizzo
-inviando feedback di analisi a Microsoft.",
-	"privacyTip": "Aumenta privacy disabilita le seguenti funzionalità:
-
-- Biometrica
-- Geolocalizzazione
-- Condivisione app su più dispositivi
-- Cronologia testi
-- Diagnostica",
-	"ccTip": "Gli appunti cloud condividono i dati degli appunti tra i tuoi dispositivi.
-Permette di copiare da un dispositivo e incollare su un altro.
-Richiede aver fatto l'accesso con un account Microsoft.",
-	"cortanaTip": "Cortana è un'assistente virtuale basato su AI.
-
-- Disablita Cortana.
-- Disablita la ricerca web nel menu Start
-- Smette di tenere traccia della cronologia ricerca",
-	"sensorTip": "Servizi che gesticono le funzionalità dei sensori,
-come rotazione automatica, luminosità automatica, ecc.
-Utile solo per tablet e dispositivi con touchscreen.",
+	"autoUpdatesTip": "Disabilita il download e l'installazione automatici degli aggiornamenti di Windows Update.\r\nInvece, mostra una notifica quando gli aggiornamenti sono disponibili.\r\nDisabilita inoltre il servizio Ottimizzazione Recapito.",
+	"driversTip": "Utile quando Windows Update rimpiazza costantemente un driver funzionante\r\ncon uno che non funziona.",
+	"telemetryServicesTip": "I servizi di Telemetria tracciano e fanno logging dei dati di utilizzo\r\ninviando feedback di analisi a Microsoft.",
+	"privacyTip": "Aumenta privacy disabilita le seguenti funzionalità:\r\n\r\n- Biometrica\r\n- Geolocalizzazione\r\n- Condivisione app su più dispositivi\r\n- Cronologia testi\r\n- Diagnostica",
+	"ccTip": "Gli appunti cloud condividono i dati degli appunti tra i tuoi dispositivi.\r\nPermette di copiare da un dispositivo e incollare su un altro.\r\nRichiede aver fatto l'accesso con un account Microsoft.",
+	"cortanaTip": "Cortana è un'assistente virtuale basato su AI.\r\n\r\n- Disablita Cortana.\r\n- Disablita la ricerca web nel menu Start\r\n- Smette di tenere traccia della cronologia ricerca",
+	"sensorTip": "Servizi che gesticono le funzionalità dei sensori,\r\ncome rotazione automatica, luminosità automatica, ecc.\r\nUtile solo per tablet e dispositivi con touchscreen.",
 	"castTip": "Rimuove dal menu del tasto destro la condivisione per i media ai dispositivi Miracast.",
 	"gameBarTip": "La Barra di gioco è un menu di accesso rapido ai servizi Xbox gaming.",
-	"insiderTip": "Il programma Windows Insider permette di testare le ultime funzionalità di Windows
-prima che vengano rilasciate al pubblico.
-È considerato un servizio non necessario per tutti gli utenti che non vogliono partecipare.",
+	"insiderTip": "Il programma Windows Insider permette di testare le ultime funzionalità di Windows\r\nprima che vengano rilasciate al pubblico.\r\nÈ considerato un servizio non necessario per tutti gli utenti che non vogliono partecipare.",
 	"CleanPreviewForm": "Anteprima pulizia",
 	"tpmSw": "Disabilita controllo TPM 2.0",
 	"leftTaskbarSw": "Allinea barra delle applicazioni a sinistra",
@@ -419,18 +377,15 @@ prima che vengano rilasciate al pubblico.
 	"hibernateTip": "Disabilita la funzione di ibernazione di Windows.",
 	"smb1Sw": "Disabilita il protocollo SMBv1",
 	"smb2Sw": "Disabilita il protocollo SMBv2",
-	"smbTip": "Il protocollo SMB{v} è responsabile della condivisione di file tra computer Windows.
-	È stato sostituito con SMBv3, che è più sicuro.",
+	"smbTip": "Il protocollo SMB{v} è responsabile della condivisione di file tra computer Windows.\r\n\tÈ stato sostituito con SMBv3, che è più sicuro.",
 	"smb2Warning": "La disattivazione di SMBv2 disattiva anche SMBv3, poiché entrambi utilizzano lo stesso stack di protocolli.",
 	"ntfsStampSw": "Disabilita il timestamp NTFS",
-	"ntfsStampTip": "Indica l'ultima volta che si è avuto accesso al file.
-	La disabilitazione può ridurre le operazioni di I/O sui dischi.",
+	"ntfsStampTip": "Indica l'ultima volta che si è avuto accesso al file.\r\n\tLa disabilitazione può ridurre le operazioni di I/O sui dischi.",
 	"autoStartToggle": "Inizia con Windows",
 	"nvidiaTelemetrySw": "Disabilita la telemetria NVIDIA",
 	"dnsTitle": "Cambia rapidamente il server DNS",
 	"vbsSw": "Disabilita la sicurezza basata sulla virtualizzazione",
-	"vbsTip": "Funzionalità del kernel che impedisce l'iniezione di driver dannosi nei processi.
-Ha un effetto negativo sulle prestazioni.",
+	"vbsTip": "Funzionalità del kernel che impedisce l'iniezione di driver dannosi nei processi.\r\nHa un effetto negativo sulle prestazioni.",
 	"winSearchSw": "Disabilita la ricerca",
 	"winSearchTip": "Disabilita il servizio di ricerca di Windows.",
 	"storeUpdatesSw": "Disabilita gli aggiornamenti di Microsoft Store",

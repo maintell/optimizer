@@ -10,7 +10,7 @@ We actively support the following version of the Optimizer:
 | ------- | -----------------   |
 | >= 17.x  | ✅               |
 
-If you are using a version older than 15.x, we highly recommend upgrading to the latest version to benefit from the latest security enhancements and features.
+If you are using a version older than 17.x, we highly recommend upgrading to the latest version to benefit from the latest security enhancements and features.
 
 ## Staying Up to Date
 

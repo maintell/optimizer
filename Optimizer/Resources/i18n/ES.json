@@ -321,42 +321,23 @@
 	"virtualAdapters": "Adaptadores virtuales",
 	"keyboards": "Teclados",
 	"pointings": "Dispositivos señaladores",
-	"performanceTip": "Colección de configuraciones internas de Windows para optimizar el rendimiento.
-Completamente seguro de aplicar.
-
-- Reduce el tiempo de espera antes de matar los procesos que no responden.
-- Disminuye el tiempo de retardo de la presentación del menú.
-- Desactiva la notificación de verificación de espacio en disco bajo
-- Desactiva la función de agitar para minimizar
-- Siempre muestra extensiones de archivo
-- Muestra archivos ocultos",
-	"networkTip": "Windows implementa un mecanismo de limitación de la red que restringirá
-tráfico de red al ejecutar aplicaciones multimedia. También puede reducir la red
-rendimiento al jugar juegos en línea.",
-	"smartScreenTip": "SmartScreen analiza automáticamente archivos, descargas y sitios web, bloqueando
-contenido peligroso ya conocido y le advierte antes de ejecutarlos.",
-	"systemRestoreTip": "Restaurar sistema es una función que permite revertir el estado de Windows
-a uno anterior para recuperarse de averías u otros problemas.",
+	"performanceTip": "Colección de configuraciones internas de Windows para optimizar el rendimiento.\r\nCompletamente seguro de aplicar.\r\n\r\n- Reduce el tiempo de espera antes de matar los procesos que no responden.\r\n- Disminuye el tiempo de retardo de la presentación del menú.\r\n- Desactiva la notificación de verificación de espacio en disco bajo\r\n- Desactiva la función de agitar para minimizar\r\n- Siempre muestra extensiones de archivo\r\n- Muestra archivos ocultos",
+	"networkTip": "Windows implementa un mecanismo de limitación de la red que restringirá\r\ntráfico de red al ejecutar aplicaciones multimedia. También puede reducir la red\r\nrendimiento al jugar juegos en línea.",
+	"smartScreenTip": "SmartScreen analiza automáticamente archivos, descargas y sitios web, bloqueando\r\ncontenido peligroso ya conocido y le advierte antes de ejecutarlos.",
+	"systemRestoreTip": "Restaurar sistema es una función que permite revertir el estado de Windows\r\na uno anterior para recuperarse de averías u otros problemas.",
 	"reportingTip": "Error Reporting recopila fallos y errores de aplicaciones y los envía a Microsoft.",
 	"defenderTelemetryTip": "Desactiva los informes de MAPS, el envío de muestras de archivos y los informes de infección de la Herramienta de eliminación de software malintencionado, así como Bloqueo a primera vista y la protección frente a aplicaciones potencialmente no deseadas. Estos cambios reducen algunas protecciones en la nube.",
-	"telemetryTasksTip": "Los servicios de telemetría envían periódicamente datos de uso y rendimiento a Microsoft,
-para futuras mejoras.",
-	"officeTelemetryTip": "La telemetría de Office envía periódicamente el uso y
-datos de rendimiento a Microsoft, para futuras mejoras.",
+	"telemetryTasksTip": "Los servicios de telemetría envían periódicamente datos de uso y rendimiento a Microsoft,\r\npara futuras mejoras.",
+	"officeTelemetryTip": "La telemetría de Office envía periódicamente el uso y\r\ndatos de rendimiento a Microsoft, para futuras mejoras.",
 	"ffTelemetryTip": "Deshabilita los servicios de informes de datos y telemetría de Mozilla Firefox.",
 	"vsTip": "Deshabilita las funciones de telemetría y comentarios de Visual Studio, incluido el cliente SQM.",
-	"chromeTelemetryTip": "Deshabilita la herramienta de informes de software y telemetria de Google Chrome
-(famosamente conocido por causar un alto uso de la CPU).",
+	"chromeTelemetryTip": "Deshabilita la herramienta de informes de software y telemetria de Google Chrome\r\n(famosamente conocido por causar un alto uso de la CPU).",
 	"printTip": "El servicio de impresión es responsable de detectar, instalar y utilizar impresoras.",
 	"faxTip": "El servicio de fax es responsable de enviar y recibir faxes.",
 	"mediaSharingTip": "Media Player Sharing permite compartir medios domésticos para Windows Media Player.",
-	"stickyTip": "Sticky Keys es una función de accesibilidad para ayudar a los usuarios de Windows con
-discapacidades físicas que reducen el tipo de movimiento asociado con
-Lesión por esfuerzo repetitivo.",
-	"homegroupTip": "HomeGroup es una función que permite compartir archivos
-en una red doméstica usando el Explorador de Windows.",
-	"superfetchTip": "Superfetch precarga las aplicaciones de uso común en la RAM, lo que provoca un alto uso del disco,
-especialmente en discos duros.",
+	"stickyTip": "Sticky Keys es una función de accesibilidad para ayudar a los usuarios de Windows con\r\ndiscapacidades físicas que reducen el tipo de movimiento asociado con\r\nLesión por esfuerzo repetitivo.",
+	"homegroupTip": "HomeGroup es una función que permite compartir archivos\r\nen una red doméstica usando el Explorador de Windows.",
+	"superfetchTip": "Superfetch precarga las aplicaciones de uso común en la RAM, lo que provoca un alto uso del disco,\r\nespecialmente en discos duros.",
 	"compatTip": "El servicio Asistente de compatibilidad detecta problemas de compatibilidad conocidos en programas más antiguos.",
 	"disableOneDriveTip": "Deshabilita la integración de almacenamiento en la nube de OneDrive.",
 	"oldMixerTip": "Restaura el clásico panel de control del mezclador de volumen.",
@@ -366,44 +347,19 @@ especialmente en discos duros.",
 	"peopleTip": "Mi gente es una nueva función que muestra los contactos recientes en la barra de tareas.",
 	"longPathsTip": "Elimina la limitación de la longitud máxima de la ruta de 256 caracteres.",
 	"inkTip": "Windows Ink proporciona soporte para bolígrafos digitales para dibujar en la pantalla.",
-	"spellTip": "Funciones exclusivas del teclado táctil como:
-
-- Autocorrección
-- Sugerencias de texto
-- Corrector ortográfico",
+	"spellTip": "Funciones exclusivas del teclado táctil como:\r\n\r\n- Autocorrección\r\n- Sugerencias de texto\r\n- Corrector ortográfico",
 	"xboxTip": "Los servicios de Xbox Live ofrecen funciones de transmisión, grabación y redes sociales para los juegos de Xbox.",
-	"actionTip": "El Centro de notificaciones es un lugar central para notificaciones y mosaicos de acción rápida,
-como Wi-Fi, Bluetooth, etc.",
-	"autoUpdatesTip": "Desactive la descarga e instalación automáticas de actualizaciones de Windows.
-En cambio, hay una notificación cuando hay nuevas actualizaciones disponibles.
-También deshabilita el servicio Optimización de entrega.",
-	"driversTip": "Útil cuando Windows Update reemplaza constantemente un
-conductor de trabajo con uno defectuoso.",
-	"telemetryServicesTip": "Los servicios de telemetría rastrean y registran los datos de uso enviando comentarios
-para análisis a Microsoft.",
-	"privacyTip": "Ajustes de privacidad adicionales que deshabilitan lo siguiente:
-
-- Biometría
-- Geolocalización
-- Comparte aplicaciones entre dispositivos
-- Registrador de texto
-- Diagnósticos",
-	"ccTip": "Cloud Clipboard comparte los datos del portapapeles en todos sus dispositivos.
-Permite copiar en un dispositivo y pegar en otro.
-Requiere iniciar sesión con una cuenta de Microsoft.",
-	"cortanaTip": "Cortana es un asistente virtual basado en IA.
-
-- Desactiva Cortana.
-- Desactiva la búsqueda web en el menú Inicio
-- Evita mantener el historial de búsqueda",
-	"sensorTip": "Servicios que gestionan la funcionalidad de los sensores,
-como rotación automática, brillo automático, etc.
-Útil solo para tabletas o dispositivos con pantalla táctil.",
+	"actionTip": "El Centro de notificaciones es un lugar central para notificaciones y mosaicos de acción rápida,\r\ncomo Wi-Fi, Bluetooth, etc.",
+	"autoUpdatesTip": "Desactive la descarga e instalación automáticas de actualizaciones de Windows.\r\nEn cambio, hay una notificación cuando hay nuevas actualizaciones disponibles.\r\nTambién deshabilita el servicio Optimización de entrega.",
+	"driversTip": "Útil cuando Windows Update reemplaza constantemente un\r\nconductor de trabajo con uno defectuoso.",
+	"telemetryServicesTip": "Los servicios de telemetría rastrean y registran los datos de uso enviando comentarios\r\npara análisis a Microsoft.",
+	"privacyTip": "Ajustes de privacidad adicionales que deshabilitan lo siguiente:\r\n\r\n- Biometría\r\n- Geolocalización\r\n- Comparte aplicaciones entre dispositivos\r\n- Registrador de texto\r\n- Diagnósticos",
+	"ccTip": "Cloud Clipboard comparte los datos del portapapeles en todos sus dispositivos.\r\nPermite copiar en un dispositivo y pegar en otro.\r\nRequiere iniciar sesión con una cuenta de Microsoft.",
+	"cortanaTip": "Cortana es un asistente virtual basado en IA.\r\n\r\n- Desactiva Cortana.\r\n- Desactiva la búsqueda web en el menú Inicio\r\n- Evita mantener el historial de búsqueda",
+	"sensorTip": "Servicios que gestionan la funcionalidad de los sensores,\r\ncomo rotación automática, brillo automático, etc.\r\nÚtil solo para tabletas o dispositivos con pantalla táctil.",
 	"castTip": "Elimina el clic derecho para compartir contenido multimedia en dispositivos Miracast.",
 	"gameBarTip": "Game Bar es un menú de acceso rápido para los servicios de juegos de Xbox.",
-	"insiderTip": "El programa Windows Insider le permite probar las últimas funciones
-antes de que se publiquen.
-Se considera un servicio innecesario para los usuarios que no desean participar.",
+	"insiderTip": "El programa Windows Insider le permite probar las últimas funciones\r\nantes de que se publiquen.\r\nSe considera un servicio innecesario para los usuarios que no desean participar.",
 	"tpmTip": "Omite los requisitos de arranque seguro y TPM 2.0, lo que permite la actualización a Windows 11.",
 	"leftTaskbarTip": "Alinea los iconos de la barra de tareas a la izquierda.",
 	"snapAssistTip": "Desactive el menú desplegable Asistente de ajuste al colocar el cursor sobre los botones de maximizar.",
@@ -421,18 +377,15 @@ Se considera un servicio innecesario para los usuarios que no desean participar.
 	"hibernateTip": "Desactiva la función de hibernación de Windows.",
 	"smb1Sw": "Deshabilitar el protocolo SMBv1",
 	"smb2Sw": "Deshabilitar el protocolo SMBv2",
-	"smbTip": "El protocolo SMB{v} es responsable de compartir archivos entre computadoras con Windows.
-	Ha sido reemplazado por SMBv3, que es más seguro.",
+	"smbTip": "El protocolo SMB{v} es responsable de compartir archivos entre computadoras con Windows.\r\n\tHa sido reemplazado por SMBv3, que es más seguro.",
 	"smb2Warning": "Deshabilitar SMBv2 también deshabilita SMBv3 porque ambos utilizan la misma pila de protocolos.",
 	"ntfsStampSw": "Deshabilitar marca de tiempo NTFS",
-	"ntfsStampTip": "Indica la marca de la última vez que se accedió al archivo.
-	Deshabilitarlo puede reducir las operaciones de E/S en los discos.",
+	"ntfsStampTip": "Indica la marca de la última vez que se accedió al archivo.\r\n\tDeshabilitarlo puede reducir las operaciones de E/S en los discos.",
 	"autoStartToggle": "Comience con el Windows",
 	"nvidiaTelemetrySw": "Deshabilitar la telemetría de NVIDIA",
 	"dnsTitle": "Cambiar rápidamente el servidor DNS",
 	"vbsSw": "Deshabilitar la seguridad basada en virtualización",
-	"vbsTip": "Característica del kernel que evita la inyección de controladores maliciosos en los procesos.
-Tiene un efecto negativo en el rendimiento.",
+	"vbsTip": "Característica del kernel que evita la inyección de controladores maliciosos en los procesos.\r\nTiene un efecto negativo en el rendimiento.",
 	"winSearchSw": "Deshabilitar búsqueda",
 	"winSearchTip": "Desactiva el servicio de búsqueda de Windows.",
 	"storeUpdatesSw": "Deshabilitar las actualizaciones de la tienda de Microsoft",

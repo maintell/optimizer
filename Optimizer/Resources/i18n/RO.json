@@ -320,15 +320,7 @@
 	"virtualAdapters": "Adaptoare virtual",
 	"keyboards": "Tastaturi",
 	"pointings": "Dispozitive de mișcare a cursorului",
-	"performanceTip": "Colecție de setări interne Windows pentru a optimiza performanța.
-	Complet sigur de aplicat.
-
-	- Reduce timpul de așteptare înainte de a termina procesele care nu răspund.
-	- Reduce timpul de întârziere pentru afișarea meniului.
-	- Dezactivează notificarea verificării spațiului pe disc redus.
-	- Dezactivați funcția de scuturare pentru a minimiza
-	- Afișează întotdeauna extensiile de fișiere
-	- Afișează fișierele ascunse",
+	"performanceTip": "Colecție de setări interne Windows pentru a optimiza performanța.\r\n\tComplet sigur de aplicat.\r\n\r\n\t- Reduce timpul de așteptare înainte de a termina procesele care nu răspund.\r\n\t- Reduce timpul de întârziere pentru afișarea meniului.\r\n\t- Dezactivează notificarea verificării spațiului pe disc redus.\r\n\t- Dezactivați funcția de scuturare pentru a minimiza\r\n\t- Afișează întotdeauna extensiile de fișiere\r\n\t- Afișează fișierele ascunse",
 	"networkTip": "Windows implementează un mecanism de limitare a rețelei care va restricționa traficul în rețea atunci când rulează aplicații multimedia. De asemenea, poate reduce performanța rețelei atunci când jucați jocuri online.",
 	"smartScreenTip": "SmartScreenul scanează automat fișierele, descărcările și site-urile web, blocând. Conținut periculos deja cunoscut și vă avertizează înainte de a le rula.",
 	"systemRestoreTip": "Restaurarea sistemului este o caracteristică care permite revenirea la starea Windows. La una anterioară pentru a recupera de la defecțiuni sau alte probleme.",
@@ -348,42 +340,21 @@
 	"compatTip": "Serviciul asistent de compatibilitate detectează probleme de compatibilitate cunoscute în programele mai vechi.",
 	"disableOneDriveTip": "Dezactivează integrato de Stocarea în cloud OneDrive",
 	"oldMixerTip": "Restabilește panoul de control clasic al mixerului de volum.",
-	"oldExplorerTip": "- Dezactivați istoricul de acces rapid
-	- Setează vizualizarea implicită a File Explorer la Acest PC
-	- Dezactivează fișierele recente
-	- Elimină Căutarea, Sarcina și Vremea din bara de activități
-	- Dezactivați Istoricul fișierelor",
+	"oldExplorerTip": "- Dezactivați istoricul de acces rapid\r\n\t- Setează vizualizarea implicită a File Explorer la Acest PC\r\n\t- Dezactivează fișierele recente\r\n\t- Elimină Căutarea, Sarcina și Vremea din bara de activități\r\n\t- Dezactivați Istoricul fișierelor",
 	"adsTip": "Împiedică reclamele să apară în meniul Start.",
 	"uODTip": "Tastatura tactilă nu mai funcții precum:",
 	"peopleTip": "Oamenii mei este o funcție nouă care arată contacte recente în bara de activități.",
 	"longPathsTip": "Elimină limita maximă de lungime a căii de 256 de caractere.",
 	"inkTip": "Windows Ink oferă suport pentru pixuri digitale, pentru a desena pe ecran.",
-	"spellTip": "Tastatura tactilă numai funcții precum:
-
-	- Corecții automate
-	- Sugestii de text
-	- Verificare a ortografiei",
+	"spellTip": "Tastatura tactilă numai funcții precum:\r\n\r\n\t- Corecții automate\r\n\t- Sugestii de text\r\n\t- Verificare a ortografiei",
 	"xboxTip": "Serviciile Xbox Live oferă streaming, înregistrare și funcții sociale pentru jocurile Xbox.",
 	"actionTip": "Centrul de notificări este un loc central pentru notificări și acțiuni rapide, cum ar fi Wi-Fi, Bluetooth etc.",
-	"autoUpdatesTip": "Dezactivează descărcarea și instalarea automată a actualizărilor Windows.
-	În schimb, există o notificare când sunt disponibile noi actualizări.
-	De asemenea, dezactivează serviciul de optimizare a livrării.",
+	"autoUpdatesTip": "Dezactivează descărcarea și instalarea automată a actualizărilor Windows.\r\n\tÎn schimb, există o notificare când sunt disponibile noi actualizări.\r\n\tDe asemenea, dezactivează serviciul de optimizare a livrării.",
 	"driversTip": "Util atunci când Windows Update înlocuiește în mod constant un driver corespunzător. Driver de lucru cu unul defect.",
-	"telemetryServicesTip": "Serviciile de telemetrie urmăresc și înregistrează datele de utilizare trimițând feedback
-	pentru analiză către Microsoft.",
-	"privacyTip": "Ajustări suplimentare de confidențialitate care dezactivează următoarele:
-
-	- Biometrie
-	- Geolocație
-	- Partajați aplicații pe dispozitive
-	- Text loggerul
-	- Diagnosticare",
+	"telemetryServicesTip": "Serviciile de telemetrie urmăresc și înregistrează datele de utilizare trimițând feedback\r\n\tpentru analiză către Microsoft.",
+	"privacyTip": "Ajustări suplimentare de confidențialitate care dezactivează următoarele:\r\n\r\n\t- Biometrie\r\n\t- Geolocație\r\n\t- Partajați aplicații pe dispozitive\r\n\t- Text loggerul\r\n\t- Diagnosticare",
 	"ccTip": "Cloud clipboardul partajează datele clipboard pe dispozitivele dvs. Acesta permite copierea pe un dispozitiv și lipirea pe altul.. Necesită conectare la contul Microsoft.",
-	"cortanaTip": "Cortana este un asistent virtual bazat pe AI.
-
-	- Dezactiva Cortana.
-	- Dezactivați căutarea pe web în meniul Start
-	- Împiedică păstrarea istoricului de căutare",
+	"cortanaTip": "Cortana este un asistent virtual bazat pe AI.\r\n\r\n\t- Dezactiva Cortana.\r\n\t- Dezactivați căutarea pe web în meniul Start\r\n\t- Împiedică păstrarea istoricului de căutare",
 	"sensorTip": "Servicii care gestionează funcționalitatea senzorilor, cum ar fi rotația automată, luminozitatea automată etc. Util numai pentru tablete sau dispozitive cu ecran tactil.",
 	"castTip": "Elimină clic dreapta pentru a partaja conținutul media pe dispozitivele Miracast.",
 	"gameBarTip": "Bara de jocuri este un meniu cu acces rapid pentru serviciile de jocuri Xbox.",
@@ -406,19 +377,15 @@
 	"hibernateTip": "Dezactivează funcția de hibernare Windows.",
 	"smb1Sw": "Dezactivați protocolul SMBv1",
 	"smb2Sw": "Dezactivați protocolul SMBv2",
-	"smbTip": "Protocolul SMB{v} este responsabil pentru partajarea fișierelor între computerele Windows.
-	A fost înlocuit cu SMBv3, care este mai sigur.",
+	"smbTip": "Protocolul SMB{v} este responsabil pentru partajarea fișierelor între computerele Windows.\r\n\tA fost înlocuit cu SMBv3, care este mai sigur.",
 	"smb2Warning": "Dezactivarea SMBv2 dezactivează și SMBv3, deoarece ambele folosesc aceeași stivă de protocoale.",
 	"ntfsStampSw": "Dezactivați marcajul de timp NTFS",
-	"ntfsStampTip": "Indică ștampila la care a fost accesat ultima dată fișierul.
-	Dezactivarea acestuia poate reduce operațiunile I/O pe discuri.",
+	"ntfsStampTip": "Indică ștampila la care a fost accesat ultima dată fișierul.\r\n\tDezactivarea acestuia poate reduce operațiunile I/O pe discuri.",
 	"autoStartToggle": "Începeți cu Windows",
 	"nvidiaTelemetrySw": "Dezactivați telemetria NVIDIA",
 	"dnsTitle": "Schimbați rapid serverul DNS",
 	"vbsSw": "Dezactivați securitatea bazată pe virtualizare",
-	"vbsTip": "Caracteristica kernel care previne injectarea driverelor rău intenționate în procese.
-	Are un efect negativ asupra performanței.",
-	"winSearchw": "Dezactivați căutarea",
+	"vbsTip": "Caracteristica kernel care previne injectarea driverelor rău intenționate în procese.\r\n\tAre un efect negativ asupra performanței.",
 	"winSearchTip": "Dezactivează serviciul de căutare Windows.",
 	"storeUpdatesSw": "Dezactivați actualizările Microsoft Store",
 	"storeUpdatesTip": "Dezactivează funcționalitatea de actualizări automate din Microsoft Store.",

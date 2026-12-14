@@ -320,28 +320,14 @@
 	"virtualAdapters": "Virtualni adapteri",
 	"keyboards": "Tipkovnice",
 	"pointings": "Pokazivački uređaji",
-	"performanceTip": "Zbirka internih Windows postavki za optimizaciju performansi.
-Potpuno je sigurno primijeniti ih.
-
-- Smanjuje vrijeme čekanja prije ubijanja neodgovornih procesa
-- Smanjuje kašnjenje prikaza izbornika
-- Onemogućuje obavijest o provjeri niskog prostora na disku
-- Onemogućuje značajku minimiziranja tresenjem
-- Uvijek prikazuje ekstenzije datoteka
-- Prikazuje skrivene datoteke",
-	"networkTip": "Windows implementira mehanizam ograničavanja mreže koji će ograničiti
-mrežni promet kada se pokreću multimedijske aplikacije. Također može smanjiti performanse mreže
-pri igranju online igara.",
-	"smartScreenTip": "SmartScreen automatski skenira datoteke, preuzimanja i web stranice,
-blokirajući već poznati opasan sadržaj i upozorava vas prije njihovog pokretanja.",
-	"systemRestoreTip": "Vraćanje sustava je funkcija koja vam omogućuje vraćanje stanja
-Windowsa na prethodno kako biste se oporavili od kvara ili drugih problema.",
+	"performanceTip": "Zbirka internih Windows postavki za optimizaciju performansi.\r\nPotpuno je sigurno primijeniti ih.\r\n\r\n- Smanjuje vrijeme čekanja prije ubijanja neodgovornih procesa\r\n- Smanjuje kašnjenje prikaza izbornika\r\n- Onemogućuje obavijest o provjeri niskog prostora na disku\r\n- Onemogućuje značajku minimiziranja tresenjem\r\n- Uvijek prikazuje ekstenzije datoteka\r\n- Prikazuje skrivene datoteke",
+	"networkTip": "Windows implementira mehanizam ograničavanja mreže koji će ograničiti\r\nmrežni promet kada se pokreću multimedijske aplikacije. Također može smanjiti performanse mreže\r\npri igranju online igara.",
+	"smartScreenTip": "SmartScreen automatski skenira datoteke, preuzimanja i web stranice,\r\nblokirajući već poznati opasan sadržaj i upozorava vas prije njihovog pokretanja.",
+	"systemRestoreTip": "Vraćanje sustava je funkcija koja vam omogućuje vraćanje stanja\r\nWindowsa na prethodno kako biste se oporavili od kvara ili drugih problema.",
 	"reportingTip": "Izvješćivanje o greškama prikuplja rušenja aplikacija i greške te ih šalje Microsoftu.",
 	"defenderTelemetryTip": "Onemogućuje MAPS izvješćivanje, slanje uzoraka datoteka i izvješćivanje o zarazama alata za uklanjanje zlonamjernog softvera, kao i blokiranje pri prvom susretu i zaštitu od potencijalno neželjenih aplikacija. Time se smanjuju neke zaštite u oblaku.",
-	"telemetryTasksTip": "Telemetrijske usluge periodično šalju podatke o korištenju i performansama
-Microsoftu, za buduća poboljšanja.",
-	"officeTelemetryTip": "Office telemetrija periodično šalje Microsoftu podatke o korištenju
-i performansama, za buduća poboljšanja.",
+	"telemetryTasksTip": "Telemetrijske usluge periodično šalju podatke o korištenju i performansama\r\nMicrosoftu, za buduća poboljšanja.",
+	"officeTelemetryTip": "Office telemetrija periodično šalje Microsoftu podatke o korištenju\r\ni performansama, za buduća poboljšanja.",
 	"ffTelemetryTip": "Onemogućuje telemetriju i usluge izvještavanja o podacima za Mozilla Firefox.",
 	"vsTip": "Onemogućuje telemetriju i značajke povratnih informacija za Visual Studio, uključujući SQM klijenta.",
 	"chromeTelemetryTip": "Onemogućuje Googleovu telemetriju za Chrome i alat za izvještavanje o softveru (poznato da uzrokuje visoku potrošnju CPU-a).",
@@ -354,53 +340,25 @@ i performansama, za buduća poboljšanja.",
 	"compatTip": "Usluga Pomoćnik za kompatibilnost otkriva poznate probleme kompatibilnosti u starijim programima.",
 	"disableOneDriveTip": "Onemogućuje integraciju cloud pohrane OneDrive.",
 	"oldMixerTip": "Vraća klasičnu kontrolnu ploču za miješanje glasnoće.",
-	"oldExplorerTip": "- Onemogućuje povijest Brzog pristupa
-- Postavlja zadani prikaz Eksplorera datoteka na Ovo računalo
-- Onemogućuje nedavne datoteke
-- Uklanja Pretraživanje, Zadatke i Vremenske prilike s programske trake
-- Onemogućuje Povijest datoteka",
+	"oldExplorerTip": "- Onemogućuje povijest Brzog pristupa\r\n- Postavlja zadani prikaz Eksplorera datoteka na Ovo računalo\r\n- Onemogućuje nedavne datoteke\r\n- Uklanja Pretraživanje, Zadatke i Vremenske prilike s programske trake\r\n- Onemogućuje Povijest datoteka",
 	"adsTip": "Sprječava prikazivanje reklama u Startnom izborniku.",
 	"uODTip": "U potpunosti uklanja integraciju cloud pohrane OneDrive.",
 	"peopleTip": "Ljudi je nova značajka koja prikazuje nedavne kontakte na programskoj traci.",
 	"longPathsTip": "Uklanja ograničenje maksimalne duljine putanje od 256 znakova.",
 	"inkTip": "Windows Ink pruža podršku za digitalne olovke za crtanje na zaslonu.",
-	"spellTip": "Samo značajke dodirne tipkovnice poput:
-
-- Automatsko ispravljanje
-- Prijedlozi teksta
-- Provjera pravopisa",
+	"spellTip": "Samo značajke dodirne tipkovnice poput:\r\n\r\n- Automatsko ispravljanje\r\n- Prijedlozi teksta\r\n- Provjera pravopisa",
 	"xboxTip": "Xbox Live usluge nude značajke streaminga, snimanja i društvenih mreža za Xbox igre.",
-	"actionTip": "Centar za obavijesti je središnje mjesto za obavijesti i pločice brzih radnji,
-poput Wi-Fi, Bluetootha itd.",
-	"autoUpdatesTip": "Onemogućuje automatsko preuzimanje i instalaciju Windows ažuriranja.
-Umjesto toga, postoji obavijest kada su dostupna nova ažuriranja.
-Također onemogućuje uslugu Optimizacija isporuke.",
-	"driversTip": "Korisno kada Windows Update stalno zamjenjuje ispravan
-upravljački program neispravnim.",
-	"telemetryServicesTip": "Telemetrijske usluge prate i bilježe podatke o korištenju šaljući povratne informacije
-za analizu Microsoftu.",
-	"privacyTip": "Dodatna privatna podešavanja onemogućuju sljedeće:
-
-- Biometriju
-- Geolokaciju
-- Dijeljenje aplikacija preko uređaja
-- Zapisnik teksta
-- Dijagnostiku",
-	"ccTip": "Oblačna međuspremnik dijeli podatke međuspremnika preko vaših uređaja.
-Omogućuje kopiranje na jednom uređaju i lijepljenje na drugom.
-Zahtijeva prijavu Microsoft računa.",
-	"cortanaTip": "Cortana je virtualni asistent temeljen na AI-u.
-
-- Onemogućuje Cortanu.
-- Onemogućuje web pretraživanje u Startnom izborniku
-- Sprječava zadržavanje povijesti pretraživanja",
-	"sensorTip": "Usluge koje upravljaju funkcionalnostima senzora,
-poput auto-rotacije, auto-svjetline itd.
-Korisne su samo za tablete ili uređaje s dodirnim zaslonom.",
+	"actionTip": "Centar za obavijesti je središnje mjesto za obavijesti i pločice brzih radnji,\r\npoput Wi-Fi, Bluetootha itd.",
+	"autoUpdatesTip": "Onemogućuje automatsko preuzimanje i instalaciju Windows ažuriranja.\r\nUmjesto toga, postoji obavijest kada su dostupna nova ažuriranja.\r\nTakođer onemogućuje uslugu Optimizacija isporuke.",
+	"driversTip": "Korisno kada Windows Update stalno zamjenjuje ispravan\r\nupravljački program neispravnim.",
+	"telemetryServicesTip": "Telemetrijske usluge prate i bilježe podatke o korištenju šaljući povratne informacije\r\nza analizu Microsoftu.",
+	"privacyTip": "Dodatna privatna podešavanja onemogućuju sljedeće:\r\n\r\n- Biometriju\r\n- Geolokaciju\r\n- Dijeljenje aplikacija preko uređaja\r\n- Zapisnik teksta\r\n- Dijagnostiku",
+	"ccTip": "Oblačna međuspremnik dijeli podatke međuspremnika preko vaših uređaja.\r\nOmogućuje kopiranje na jednom uređaju i lijepljenje na drugom.\r\nZahtijeva prijavu Microsoft računa.",
+	"cortanaTip": "Cortana je virtualni asistent temeljen na AI-u.\r\n\r\n- Onemogućuje Cortanu.\r\n- Onemogućuje web pretraživanje u Startnom izborniku\r\n- Sprječava zadržavanje povijesti pretraživanja",
+	"sensorTip": "Usluge koje upravljaju funkcionalnostima senzora,\r\npoput auto-rotacije, auto-svjetline itd.\r\nKorisne su samo za tablete ili uređaje s dodirnim zaslonom.",
 	"castTip": "Uklanja desni klik za dijeljenje medijskog sadržaja na Miracast uređaje.",
 	"gameBarTip": "Traka igara je izbornik za brzi pristup Xbox gaming uslugama.",
-	"insiderTip": "Windows Insider program vam omogućuje testiranje najnovijih značajki
-prije nego što se objave javnosti. Smatra se nepotrebnom uslugom za korisnike koji ne žele sudjelovati.",
+	"insiderTip": "Windows Insider program vam omogućuje testiranje najnovijih značajki\r\nprije nego što se objave javnosti. Smatra se nepotrebnom uslugom za korisnike koji ne žele sudjelovati.",
 	"storeUpdatesSw": "Onemogući ažuriranja Microsoft Storea",
 	"storeUpdatesTip": "Onemogućuje funkcionalnost automatskog ažuriranja Microsoft Storea.",
 	"tpmTip": "Zaobilazi Secure Boot i TPM 2.0 zahtjeve, omogućavajući nadogradnju na Windows 11.",

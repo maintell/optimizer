@@ -319,14 +319,7 @@
 	"virtualAdapters": "Virtuelle Adapter",
 	"keyboards": "Tastaturen",
 	"pointings": "Zeigegeräte",
-	"performanceTip": "Sammlung von internen Windows-Einstellungen zur Leistungsoptimierung. Völlig sicher in der Anwendung.
-
-	- Verringert Wartezeit vor dem Beenden von nicht reagierenden Prozessen.
-	- Verringert die Verzögerung der Menüanzeige.
-	- Deaktiviert die Benachrichtigung bei geringem Speicherplatz.
-	- Deaktiviert die Funktion Schütteln zum Minimieren.
-	- Zeigt immer Dateierweiterungen an
-	- Zeigt versteckte Dateien",
+	"performanceTip": "Sammlung von internen Windows-Einstellungen zur Leistungsoptimierung. Völlig sicher in der Anwendung.\r\n\r\n\t- Verringert Wartezeit vor dem Beenden von nicht reagierenden Prozessen.\r\n\t- Verringert die Verzögerung der Menüanzeige.\r\n\t- Deaktiviert die Benachrichtigung bei geringem Speicherplatz.\r\n\t- Deaktiviert die Funktion Schütteln zum Minimieren.\r\n\t- Zeigt immer Dateierweiterungen an\r\n\t- Zeigt versteckte Dateien",
 	"networkTip": "Windows implementiert einen Mechanismus zur Netzwerkdrosselung, der den Netzwerkverkehr einschränkt, wenn Multimedia-Anwendungen ausgeführt werden. Dies kann auch die Netzwerkleistung verringern, wenn Sie Online-Spiele spielen.",
 	"smartScreenTip": "SmartScreen scannt automatisch Dateien, Downloads und Websites, blockiert bereits bekannte gefährliche Inhalte und warnt Sie, bevor Sie diese ausführen.",
 	"systemRestoreTip": "Die Systemwiederherstellung ist eine Funktion, mit der der jetzige Zustand von Windows auf einen früheren Zustand zurückgesetzt werden kann, um Fehlfunktionen oder anderen Problemen zu lösen.",
@@ -336,9 +329,7 @@
 	"officeTelemetryTip": "Office-Telemetrie-Dienste senden regelmäßig Nutzungs- und Leistungsdaten an Microsoft, für künftige Verbesserungen.",
 	"ffTelemetryTip": "Deaktiviert Mozilla Firefox Telemetrie- und Datenberichtsdienste.",
 	"vsTip": "Deaktiviert Telemetrie- und Feedback-Funktionen von Visual Studio, einschließlich des SQM-Clients.",
-	"chromeTelemetryTip": "Deaktiviert das Telemetrie- und Software-Berichtstool von Google Chrome.
-	(bekannt dafür, dass es eine hohe CPU - Auslastung verursacht).
-	",
+	"chromeTelemetryTip": "Deaktiviert das Telemetrie- und Software-Berichtstool von Google Chrome.\r\n\t(bekannt dafür, dass es eine hohe CPU - Auslastung verursacht).\r\n\t",
 	"printTip": "Der Druckdienst ist für das Erkennen, Installieren und Verwenden von Druckern zuständig.",
 	"faxTip": "Der Faxdienst ist für das Senden und Empfangen von Faxnachrichten zuständig.",
 	"mediaSharingTip": "Die Media Player-Freigabe ist für die Freigabe von Heim-Medien für den Windows Media Player zuständig.",
@@ -354,29 +345,15 @@
 	"peopleTip": "My People ist eine neue Funktion, die aktuelle Kontakte in der Taskleiste anzeigt.",
 	"longPathsTip": "Entfernt die maximale Pfadlängenbegrenzung von 256 Zeichen.",
 	"inkTip": "Windows Ink fügt Unterstützung für digitale Stifte zum Zeichnen auf dem Bildschirm hinzu.",
-	"spellTip": "Nur Touch-Tastatur-Funktionen wie:
-
-	- Auto-Korrektur
-	-Textvorschläge
-	-Rechtschreibprüfung",
+	"spellTip": "Nur Touch-Tastatur-Funktionen wie:\r\n\r\n\t- Auto-Korrektur\r\n\t-Textvorschläge\r\n\t-Rechtschreibprüfung",
 	"xboxTip": "Xbox Live-Dienste bieten Streaming-, Aufnahme- und soziale Funktionen für Xbox-Spiele.",
 	"actionTip": "Das Benachrichtigungscenter ist ein zentraler Ort für Benachrichtigungen und Schnellaktionskacheln, wie Wi-Fi, Bluetooth, etc.",
 	"autoUpdatesTip": "Deaktiviert das automatische Herunterladen und Installieren von Windows-Updates. Stattdessen erfolgt eine Benachrichtigung, wenn neue Updates verfügbar sind. Außerdem wird der Dienst Bereitstellungsoptimierung deaktiviert.",
 	"driversTip": "Nützlich, wenn Windows Update ständig einen ordnungsgemäß funktionierenden Treiber durch einen fehlerhaften ersetzt.",
 	"telemetryServicesTip": "Telemetrie-Dienste verfolgen und protokollieren Nutzungsdaten und senden Feedback and Microsoft zur Analyse.",
-	"privacyTip": "Zusätzliche Datenschutz-Tweaks, die Folgendes deaktivieren:
-
-	- Biometrie
-	- Geolokalisierung
-	- Geräteübergreifende Freigabe von Apps
-	- Text-Logger
-	- Diagnose",
+	"privacyTip": "Zusätzliche Datenschutz-Tweaks, die Folgendes deaktivieren:\r\n\r\n\t- Biometrie\r\n\t- Geolokalisierung\r\n\t- Geräteübergreifende Freigabe von Apps\r\n\t- Text-Logger\r\n\t- Diagnose",
 	"ccTip": "Die Cloud-Zwischenablage gibt die Daten der Zwischenablage für alle Geräte frei. So können Sie auf einem Gerät kopieren und auf einem anderen einfügen. Erfordert die Anmeldung bei einem Microsoft-Konto.",
-	"cortanaTip": "Cortana ist eine virtuelle KI-basierte Assistentin.
-
-	- Deaktiviert Cortana.
-	- Deaktiviert die Websuche im Startmenü
-	- Verhindert, dass der Suchverlauf gespeichert wird",
+	"cortanaTip": "Cortana ist eine virtuelle KI-basierte Assistentin.\r\n\r\n\t- Deaktiviert Cortana.\r\n\t- Deaktiviert die Websuche im Startmenü\r\n\t- Verhindert, dass der Suchverlauf gespeichert wird",
 	"sensorTip": "Dienste, die die Funktionalität von Sensoren verwalten, wie z.B automatische Drehung, automatische Helligkeit, etc. Nützlich nur für Tablets oder Geräte mit Touchscreen.",
 	"castTip": "Entfernt den Rechtsklick, um Medieninhalte an Miracast-Geräte zu übertragen.",
 	"gameBarTip": "Game Bar ist ein Zugriffsmenü für Xbox Spieldienste.",
@@ -398,18 +375,15 @@
 	"hibernateTip": "Deaktiviert die Windows-Ruhezustandsfunktion.",
 	"smb1Sw": "Deaktiviere das SMBv1-Protokoll",
 	"smb2Sw": "Deaktiviere das SMBv2-Protokoll",
-	"smbTip": "Das SMB{v}-Protokoll ist für die Dateifreigabe zwischen Windows-Computern verantwortlich.
-	Es wurde durch SMBv3 ersetzt, das sicherer ist.",
+	"smbTip": "Das SMB{v}-Protokoll ist für die Dateifreigabe zwischen Windows-Computern verantwortlich.\r\n\tEs wurde durch SMBv3 ersetzt, das sicherer ist.",
 	"smb2Warning": "Durch das Deaktivieren von SMBv2 wird auch SMBv3 deaktiviert, da beide denselben Protokollstapel verwenden.",
 	"ntfsStampSw": "Deaktiviere den NTFS-Zeitstempel",
-	"ntfsStampTip": "Gibt den Zeitpunkt des letzten Zugriffs auf die Datei an.
-	Durch Deaktivieren können die E/A-Vorgänge auf den Festplatten reduziert werden.",
+	"ntfsStampTip": "Gibt den Zeitpunkt des letzten Zugriffs auf die Datei an.\r\n\tDurch Deaktivieren können die E/A-Vorgänge auf den Festplatten reduziert werden.",
 	"autoStartToggle": "Starte mit Windows",
 	"nvidiaTelemetrySw": "Deaktivieren Sie die NVIDIA-Telemetrie",
 	"dnsTitle": "Ändern Sie schnell den DNS-Server",
 	"vbsSw": "Deaktivieren Sie die virtualisierungsbasierte Sicherheit",
-	"vbsTip": "Kernel-Funktion, die das Einschleusen bösartiger Treiber in Prozesse verhindert.
-	Es wirkt sich negativ auf die Leistung aus.",
+	"vbsTip": "Kernel-Funktion, die das Einschleusen bösartiger Treiber in Prozesse verhindert.\r\n\tEs wirkt sich negativ auf die Leistung aus.",
 	"winSearchSw": "Suche deaktivieren",
 	"winSearchTip": "Deaktiviert den Windows-Suchdienst.",
 	"storeUpdatesSw": "Deaktivieren Sie Microsoft Store-Updates",

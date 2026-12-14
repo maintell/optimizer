@@ -321,43 +321,23 @@
 	"virtualAdapters": "Sanal Bagdastırıcılar",
 	"keyboards": "Klavyeler",
 	"pointings": "Isaret Aygıtları",
-	"performanceTip": "Performansı optimize etmek için dahili Windows ayarlarının toplanması.
-Uygulanması tamamen güvenlidir.
-
-- Yanıt vermeyen süreçleri öldürmeden önce bekleme süresini azaltır.
-- Menü gösterme gecikme süresini azaltır.
-- Düşük disk alanı kontrol bildirimini devre dışı bırakır
-- En aza indirmek için salla özelliğini devre dışı bırakır
-- Her zaman dosya uzantılarını gösterir
-- Gizli dosyaları gösterir",
-	"networkTip": "Windows, multimedya uygulamalarını çalıştırırken
-ağ trafiğini kısıtlayacak bir ağ kısıtlama mekanizması uygular.
-Ayrıca çevrimiçi oyunlar oynarken ağın performansını da düşürebilir.",
-	"smartScreenTip": "SmartScreen dosyaları, indirmeleri ve web sitelerini otomatik olarak tarar.
-Zaten bilinen tehlikeli içeriği engeller ve çalıştırmadan önce sizi uyarır.",
-	"systemRestoreTip": "Sistem Geri Yükleme, arızalardan veya diğer sorunlardan kurtulmak için
-Windows'un durumunu bir öncekine döndürmeyi sağlayan bir özelliktir.",
+	"performanceTip": "Performansı optimize etmek için dahili Windows ayarlarının toplanması.\r\nUygulanması tamamen güvenlidir.\r\n\r\n- Yanıt vermeyen süreçleri öldürmeden önce bekleme süresini azaltır.\r\n- Menü gösterme gecikme süresini azaltır.\r\n- Düşük disk alanı kontrol bildirimini devre dışı bırakır\r\n- En aza indirmek için salla özelliğini devre dışı bırakır\r\n- Her zaman dosya uzantılarını gösterir\r\n- Gizli dosyaları gösterir",
+	"networkTip": "Windows, multimedya uygulamalarını çalıştırırken\r\nağ trafiğini kısıtlayacak bir ağ kısıtlama mekanizması uygular.\r\nAyrıca çevrimiçi oyunlar oynarken ağın performansını da düşürebilir.",
+	"smartScreenTip": "SmartScreen dosyaları, indirmeleri ve web sitelerini otomatik olarak tarar.\r\nZaten bilinen tehlikeli içeriği engeller ve çalıştırmadan önce sizi uyarır.",
+	"systemRestoreTip": "Sistem Geri Yükleme, arızalardan veya diğer sorunlardan kurtulmak için\r\nWindows'un durumunu bir öncekine döndürmeyi sağlayan bir özelliktir.",
 	"reportingTip": "Hata Raporlama, uygulama çökmelerini ve hatalarını toplar ve bunları Microsoft'a gönderir.",
 	"defenderTelemetryTip": "MAPS raporlamasını, dosya örneği gönderimini ve Kötü Amaçlı Yazılımları Temizleme Aracı enfeksiyon raporlamasını; ayrıca İlk Görüşte Engelleme ve istenmeyebilecek uygulamalara karşı korumayı devre dışı bırakır. Bu değişiklikler bazı bulut tabanlı korumaları azaltır.",
-	"telemetryTasksTip": "Telemetri hizmetleri, gelecekteki iyileştirmeler için düzenli aralıklarla
-kullanım ve performans verilerini Microsoft'a gönderir.",
-	"officeTelemetryTip": "Office telemetrisi, gelecekteki iyileştirmeler için düzenli aralıklarla
-kullanım ve performans verilerini Microsoft'a gönderir.",
+	"telemetryTasksTip": "Telemetri hizmetleri, gelecekteki iyileştirmeler için düzenli aralıklarla\r\nkullanım ve performans verilerini Microsoft'a gönderir.",
+	"officeTelemetryTip": "Office telemetrisi, gelecekteki iyileştirmeler için düzenli aralıklarla\r\nkullanım ve performans verilerini Microsoft'a gönderir.",
 	"ffTelemetryTip": "Mozilla Firefox telemetri ve veri raporlama hizmetlerini devre dısı bırakır.",
-	"vsTip": "SQM istemcisi de dahil olmak üzere Visual Studio telemetri
-ve geri bildirim ozelliklerini devre dısı bırakır.",
-	"chromeTelemetryTip": "Google Chrome telemetri ve yazılım raporlama aracını devre dısı bırakır
-(yuksek CPU kullanımına neden oldugu bilinmektedir).",
+	"vsTip": "SQM istemcisi de dahil olmak üzere Visual Studio telemetri\r\nve geri bildirim ozelliklerini devre dısı bırakır.",
+	"chromeTelemetryTip": "Google Chrome telemetri ve yazılım raporlama aracını devre dısı bırakır\r\n(yuksek CPU kullanımına neden oldugu bilinmektedir).",
 	"printTip": "Yazıcıların algılanmasından, kurulmasından ve kullanılmasından yazdırma hizmeti sorumludur.",
 	"faxTip": "Faks servisi, faks gönderip almaktan sorumludur..",
 	"mediaSharingTip": "Media Player Sharing, Windows Media Player için ev medyası paylaşımı sağlar.",
-	"stickyTip": "Yapışkan Tuşlar, fiziksel engelli Windows kullanıcılarının
-tekrarlayan zorlanma yaralanmalarıyla ilişkili hareket türünü azaltmasına
-yardımcı olan bir erişilebilirlik özelliğidir.",
-	"homegroupTip": "Ev Grubu, Windows Gezgini'ni kullanarak bir ev ağındaki dosyaların
-paylaşılmasına izin veren bir özelliktir.",
-	"superfetchTip": "Superfetch, yaygın olarak kullanılan uygulamaları RAM'e önceden yükler ve özellikle HDD'lerde
-yüksek disk kullanımına neden olur.",
+	"stickyTip": "Yapışkan Tuşlar, fiziksel engelli Windows kullanıcılarının\r\ntekrarlayan zorlanma yaralanmalarıyla ilişkili hareket türünü azaltmasına\r\nyardımcı olan bir erişilebilirlik özelliğidir.",
+	"homegroupTip": "Ev Grubu, Windows Gezgini'ni kullanarak bir ev ağındaki dosyaların\r\npaylaşılmasına izin veren bir özelliktir.",
+	"superfetchTip": "Superfetch, yaygın olarak kullanılan uygulamaları RAM'e önceden yükler ve özellikle HDD'lerde\r\nyüksek disk kullanımına neden olur.",
 	"compatTip": "Uyumluluk Yardımcısı hizmeti, eski programlarda bilinen uyumluluk sorunlarını algılar.",
 	"disableOneDriveTip": "OneDrive bulut depolama entegrasyonunu devre dışı bırakır.",
 	"oldMixerTip": "Klasik ses mikseri kontrol panelini geri yükler.",
@@ -367,44 +347,19 @@ yüksek disk kullanımına neden olur.",
 	"peopleTip": "Kişilerim, görev çubuğunda en son kişileri gösteren yeni bir özelliktir.",
 	"longPathsTip": "256 karakterlik maksimum yol uzunluğu sınırlamasını kaldırır.",
 	"inkTip": "Windows Ink, ekranda çizim yapmak için dijital kalemler için destek sağlar.",
-	"spellTip": "Yalnızca dokunmatik klavye gibi özellikler:
-
-- Otomatik düzeltme
-- Metin önerileri
-- Yazım denetimi",
+	"spellTip": "Yalnızca dokunmatik klavye gibi özellikler:\r\n\r\n- Otomatik düzeltme\r\n- Metin önerileri\r\n- Yazım denetimi",
 	"xboxTip": "Xbox Live hizmetleri, Xbox oyunları için akış, kayıt ve sosyal özellikler sunar.",
-	"actionTip": "Bildirim Merkezi, bildirimler ve hızlı eylem kutucukları için merkezi bir yerdir.
-Wi-Fi, Bluetooth vb.",
-	"autoUpdatesTip": "Windows güncellemelerinin otomatik olarak indirilmesini ve yüklenmesini devre dışı bırakır.
-Bunun yerine, yeni güncellemeler mevcut olduğunda bir bildirim var.
-Ayrıca Teslimat Optimizasyonu hizmetini de devre dışı bırakır.",
-	"driversTip": "Windows Update, düzgün çalışan bir sürücüyü sürekli olarak hatalı bir sürücüyle
-değiştirdiğinde kullanışlıdır.",
-	"telemetryServicesTip": "Telemetri hizmetleri, Microsoft'a analiz için geri bildirim göndererek
-kullanım verilerini izler ve günlüğe kaydeder.",
-	"privacyTip": "Aşağıdakileri devre dışı bırakan ekstra gizlilik ayarları:
-
-- Biyometri
-- Coğrafi konum
-- Uygulamaları cihazlar arasında paylaşın
-- Metin kaydedici
-- Teşhis",
-	"ccTip": "Cloud Clipboard, pano verilerini cihazlarınız arasında paylaşır.
-Bir cihaza kopyalayıp diğerine yapıştırmaya izin verir.
-Microsoft hesabında oturum açmayı gerektirir.",
-	"cortanaTip": "Cortana, sanal bir AI tabanlı asistandır.
-
-- Cortana'yı devre dışı bırakın.
-- Başlat Menüsünde web aramasını devre dışı bırakın
-- Arama geçmişinin tutulmasını engeller",
-	"sensorTip": "Sensörlerin işlevselliğini yöneten hizmetler,
-otomatik döndürme, otomatik parlaklık vb.
-Yalnızca dokunmatik ekranlı tabletler veya cihazlar için kullanışlıdır.",
+	"actionTip": "Bildirim Merkezi, bildirimler ve hızlı eylem kutucukları için merkezi bir yerdir.\r\nWi-Fi, Bluetooth vb.",
+	"autoUpdatesTip": "Windows güncellemelerinin otomatik olarak indirilmesini ve yüklenmesini devre dışı bırakır.\r\nBunun yerine, yeni güncellemeler mevcut olduğunda bir bildirim var.\r\nAyrıca Teslimat Optimizasyonu hizmetini de devre dışı bırakır.",
+	"driversTip": "Windows Update, düzgün çalışan bir sürücüyü sürekli olarak hatalı bir sürücüyle\r\ndeğiştirdiğinde kullanışlıdır.",
+	"telemetryServicesTip": "Telemetri hizmetleri, Microsoft'a analiz için geri bildirim göndererek\r\nkullanım verilerini izler ve günlüğe kaydeder.",
+	"privacyTip": "Aşağıdakileri devre dışı bırakan ekstra gizlilik ayarları:\r\n\r\n- Biyometri\r\n- Coğrafi konum\r\n- Uygulamaları cihazlar arasında paylaşın\r\n- Metin kaydedici\r\n- Teşhis",
+	"ccTip": "Cloud Clipboard, pano verilerini cihazlarınız arasında paylaşır.\r\nBir cihaza kopyalayıp diğerine yapıştırmaya izin verir.\r\nMicrosoft hesabında oturum açmayı gerektirir.",
+	"cortanaTip": "Cortana, sanal bir AI tabanlı asistandır.\r\n\r\n- Cortana'yı devre dışı bırakın.\r\n- Başlat Menüsünde web aramasını devre dışı bırakın\r\n- Arama geçmişinin tutulmasını engeller",
+	"sensorTip": "Sensörlerin işlevselliğini yöneten hizmetler,\r\notomatik döndürme, otomatik parlaklık vb.\r\nYalnızca dokunmatik ekranlı tabletler veya cihazlar için kullanışlıdır.",
 	"castTip": "Medya içeriğini Miracast cihazlarıyla paylaşmak için sağ tıklamayı kaldırır.",
 	"gameBarTip": "Oyun Çubuğu, Xbox oyun hizmetleri için hızlı erişim menüsüdür.",
-	"insiderTip": "Windows Insider programı, en son özellikleri halka açıklanmadan önce
-test etmenize olanak tanır.
-Katılmak istemeyen kullanıcılar için gereksiz bir hizmet olarak kabul edilir.",
+	"insiderTip": "Windows Insider programı, en son özellikleri halka açıklanmadan önce\r\ntest etmenize olanak tanır.\r\nKatılmak istemeyen kullanıcılar için gereksiz bir hizmet olarak kabul edilir.",
 	"tpmTip": "Güvenli Önyükleme ve TPM 2.0 gereksinimlerini atlayarak Windows 11'e yükseltmeye izin verir.",
 	"leftTaskbarTip": "Görev çubuğu simgelerini sola hizalar.",
 	"snapAssistTip": "Büyütme düğmeleri üzerinde gezinirken Snap Assist Flyout'u devre dışı bırakın.",
@@ -422,18 +377,15 @@ Katılmak istemeyen kullanıcılar için gereksiz bir hizmet olarak kabul edilir
 	"hibernateTip": "Windows hazırda bekletme özelliğini devre dışı bırakır.",
 	"smb1Sw": "SMBv1 Protokolünü Devre Dışı Bırak",
 	"smb2Sw": "SMBv2 Protokolünü Devre Dışı Bırak",
-	"smbTip": "SMB{v} protokolü, Windows bilgisayarlar arasında dosya paylaşımından sorumludur.
-	Daha güvenli olan SMBv3 ile değiştirildi.",
+	"smbTip": "SMB{v} protokolü, Windows bilgisayarlar arasında dosya paylaşımından sorumludur.\r\n\tDaha güvenli olan SMBv3 ile değiştirildi.",
 	"smb2Warning": "SMBv2'yi devre dışı bırakmak, her ikisi de aynı protokol yığınını kullandığından SMBv3'ü de devre dışı bırakır.",
 	"ntfsStampSw": "NTFS Zaman Damgasını Devre Dışı Bırak",
-	"ntfsStampTip": "Dosyanın en son erişilen damgasını gösterir.
-	Devre dışı bırakmak, disklerdeki G/Ç işlemlerini azaltabilir.",
+	"ntfsStampTip": "Dosyanın en son erişilen damgasını gösterir.\r\n\tDevre dışı bırakmak, disklerdeki G/Ç işlemlerini azaltabilir.",
 	"autoStartToggle": "Windows başla",
 	"nvidiaTelemetrySw": "NVIDIA Telemetrisini Devre Dışı Bırak",
 	"dnsTitle": "DNS sunucusunu hızla değiştirin",
 	"vbsSw": "Sanallaştırma Tabanlı Güvenliği Devre Dışı Bırak",
-	"vbsTip": "Kötü amaçlı sürücülerin işlemlere eklenmesini önleyen çekirdek özelliği.
-Performansa olumsuz etkisi vardır.",
+	"vbsTip": "Kötü amaçlı sürücülerin işlemlere eklenmesini önleyen çekirdek özelliği.\r\nPerformansa olumsuz etkisi vardır.",
 	"winSearchSw": "Aramayı Devre Dışı Bırak",
 	"winSearchTip": "Windows arama hizmetini devre dışı bırakır.",
 	"storeUpdatesSw": "Microsoft Store Güncellemelerini Devre Dışı Bırak",

@@ -320,14 +320,7 @@
 	"virtualAdapters": "Adaptery wirtualne",
 	"keyboards": "Klawiatury",
 	"pointings": "Myszy",
-	"performanceTip": "Podstawowe ustawienia systemu Windows poprawiające wydajność.\nBezpieczne dla Twojego systemu.\n
-
-- Skraca czas oczekiwania przed zabiciem niereagujących procesów;
-- Zmniejsza czas opóźnienia wyświetlania menu;
-- Wyłącza powiadomienie o małej ilości miejsca na dysku;
-- Wyłącza potrząśnięcie, aby zminimalizować funkcję;
-- Zawsze pokazuj rozszerzenia plików;
-- Wyświetla ukryte pliki",
+	"performanceTip": "Podstawowe ustawienia systemu Windows poprawiające wydajność.\nBezpieczne dla Twojego systemu.\n\r\n\r\n- Skraca czas oczekiwania przed zabiciem niereagujących procesów;\r\n- Zmniejsza czas opóźnienia wyświetlania menu;\r\n- Wyłącza powiadomienie o małej ilości miejsca na dysku;\r\n- Wyłącza potrząśnięcie, aby zminimalizować funkcję;\r\n- Zawsze pokazuj rozszerzenia plików;\r\n- Wyświetla ukryte pliki",
 	"networkTip": "Może zmniejszyć obciążenie sieci i poprawić wydajność w grach online.",
 	"smartScreenTip": "SmartScreen automatycznie skanuje pliki, pliki do pobrania i strony internetowe\ni blokuje znane niebezpieczne treści i ostrzega przed ich uruchomieniem.",
 	"systemRestoreTip": "Przywracanie systemu to funkcja, która umożliwia przywrócenie stanu systemu Windows do momentu ostatniego zapisania stanów systemu.",
@@ -347,32 +340,19 @@
 	"compatTip": "Usługa Asystent zgodności wykrywa znane problemy ze zgodnością w starszych programach.",
 	"disableOneDriveTip": "Wyłącza przechowywanie w chmurze OneDrive.",
 	"oldMixerTip": "Przywraca klasyczny mikser do regulacji głośności.",
-	"oldExplorerTip": "- Wyłącza historię szybkiego dostępu;
-- Eksplorator plików otworzy się w sekcji „Ten komputer”;
-- Wyłącza historię ostatnich plików;
-- Usuwa wyszukiwanie, zadania i pogodę z paska zadań.",
+	"oldExplorerTip": "- Wyłącza historię szybkiego dostępu;\r\n- Eksplorator plików otworzy się w sekcji „Ten komputer”;\r\n- Wyłącza historię ostatnich plików;\r\n- Usuwa wyszukiwanie, zadania i pogodę z paska zadań.",
 	"adsTip": "Zapobiega wyświetlaniu reklam w menu Start.",
 	"uODTip": "Usuwa magazyn w chmurze OneDrive.",
 	"peopleTip": "People - to nowa funkcja, która pokazuje ostatnie kontakty na pasku zadań.",
 	"longPathsTip": "Usuwa limit 256 znaków dla ścieżek plików i folderów.",
 	"inkTip": "Windows Ink — obsługuje cyfrowe pióra/pióra/pędzle do rysowania na ekranie.",
-	"spellTip": "Klawiatura dotykowa posiada takie funkcje jak:
-
-- Autokorekta (T9);
-- Sugestie tekstowe;
-- Sprawdzanie pisowni.",
+	"spellTip": "Klawiatura dotykowa posiada takie funkcje jak:\r\n\r\n- Autokorekta (T9);\r\n- Sugestie tekstowe;\r\n- Sprawdzanie pisowni.",
 	"xboxTip": "Xbox Live to funkcja przesyłania strumieniowego, nagrywania i mediów społecznościowych dla gier Xbox.",
 	"actionTip": "Centrum powiadomień to centralne miejsce, w którym system Windows 10\nwyświetla powiadomienia o zdarzeniach, które mogą być dla Ciebie ważne.",
 	"autoUpdatesTip": "Wyłącza automatyczne pobieranie i instalację aktualizacji. Powiadomienie o dostępnych aktualizacjach będą pojawiać się na pasku zadań.",
 	"driversTip": "Gdy ta funkcja jest uruchomiona, system Windows może zastąpić działający sterownik niedziałającym.",
 	"telemetryServicesTip": "Usługi telemetryczne okresowo wysyłają dane dotyczące użytkowania i wydajności do firmy Microsoft w celu dalszego ulepszania.",
-	"privacyTip": "Aby poprawić prywatność, wyłącz następujące funkcje:
-
-- Biometria;
-- Geolokalizacja;
-- Udostępniaj aplikacje na różnych urządzeniach;
-- Rejestrator tekstu;
-- Diagnostyka.",
+	"privacyTip": "Aby poprawić prywatność, wyłącz następujące funkcje:\r\n\r\n- Biometria;\r\n- Geolokalizacja;\r\n- Udostępniaj aplikacje na różnych urządzeniach;\r\n- Rejestrator tekstu;\r\n- Diagnostyka.",
 	"ccTip": "Schowek to funkcja, która umożliwia zapisywanie i synchronizowanie schowka na urządzeniach z systemem Windows.",
 	"cortanaTip": "Cortana to funkcja, która pozwala sterować urządzeniem za pomocą głosu i uzyskiwać informacje z Internetu.",
 	"sensorTip": "Wyłącz czujniki, takie jak automatyczna jasność, automatyczna korekcja kolorów itp.",

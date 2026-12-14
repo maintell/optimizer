@@ -75,7 +75,6 @@
 	"snapAssistSw": "停用 Snap 助理",
 	"widgetsSw": "停用小工具",
 	"chatSw": "停用聊天",
-	"stickersSw": "停用貼圖",
 	"smallerTaskbarSw": "縮小工作列大小",
 	"classicRibbonSw": "在檔案總管中啟用傳統功能區",
 	"classicContextSw": "啟用傳統右鍵選單",
@@ -321,88 +320,45 @@
 	"physicalAdapters": "實體網路卡",
 	"virtualAdapters": "虛擬網路卡",
 	"keyboards": "鍵盤",
-	"performanceTip": "收集內部 Windows 設定以最佳化效能。
-	使用上完全安全。
-
-	- 減少強制終止無回應應用程式之前的等待時間。
-	- 減少選單顯示延遲時間。
-	- 停用低磁碟空間檢查通知
-	- 停用搖晃視窗最小化功能
-	- 始終顯示檔案副檔名
-	- 顯示隱藏檔案",
-	"networkTip": "Windows 實現了一個網路節流機制，該機制將限制
-	執行多媒體應用程式時的網路流量。它還可以降低網路的佔用
-	在玩網路遊戲時的表現。",
-	"smartScreenTip": "SmartScreen 自動掃描檔案、下載和網站，阻擋
-	已知的危險內容，並在執行它們之前警告您。",
-	"systemRestoreTip": "系統還原是一個功能，允許將 Windows 的狀態
-	還原到先前的狀態以還原故障或其他問題。",
+	"performanceTip": "收集內部 Windows 設定以最佳化效能。\r\n\t使用上完全安全。\r\n\r\n\t- 減少強制終止無回應應用程式之前的等待時間。\r\n\t- 減少選單顯示延遲時間。\r\n\t- 停用低磁碟空間檢查通知\r\n\t- 停用搖晃視窗最小化功能\r\n\t- 始終顯示檔案副檔名\r\n\t- 顯示隱藏檔案",
+	"networkTip": "Windows 實現了一個網路節流機制，該機制將限制\r\n\t執行多媒體應用程式時的網路流量。它還可以降低網路的佔用\r\n\t在玩網路遊戲時的表現。",
+	"smartScreenTip": "SmartScreen 自動掃描檔案、下載和網站，阻擋\r\n\t已知的危險內容，並在執行它們之前警告您。",
+	"systemRestoreTip": "系統還原是一個功能，允許將 Windows 的狀態\r\n\t還原到先前的狀態以還原故障或其他問題。",
 	"reportingTip": "錯誤報告收集應用程式崩潰和錯誤並將它們傳送給微軟。",
 	"defenderTelemetryTip": "停用 MAPS 回報、檔案範例提交、惡意軟體移除工具感染回報，以及首次封鎖和潛在不需要應用程式防護。這些變更會降低部分雲端輔助防護能力。",
-	"telemetryTasksTip": "遙測服務定期向微軟傳送使用和效能資料，
-	以便未來改進。",
-	"officeTelemetryTip": "Office 遙測定期傳送使用情況和
-	效能資料到微軟，以便未來改進。",
+	"telemetryTasksTip": "遙測服務定期向微軟傳送使用和效能資料，\r\n\t以便未來改進。",
+	"officeTelemetryTip": "Office 遙測定期傳送使用情況和\r\n\t效能資料到微軟，以便未來改進。",
 	"ffTelemetryTip": "停用 Mozilla Firefox 遙測和資料報告服務。",
 	"vsTip": "停用 Visual Studio 遙測和回饋功能，包括 SQM 用戶端。",
-	"chromeTelemetryTip": "停用 Google Chrome 遙測和軟體報告工具
-	（可能會導致 CPU 使用率變高)。",
+	"chromeTelemetryTip": "停用 Google Chrome 遙測和軟體報告工具\r\n\t（可能會導致 CPU 使用率變高)。",
 	"printTip": "列印服務負責檢測、安裝和使用印表機。",
 	"faxTip": "傳真服務負責傳送和接收傳真。",
 	"mediaSharingTip": "媒體播放器分享為 Windows 媒體播放器提供家庭媒體分享。",
-	"stickyTip": "相黏鍵是一個幫助 Windows 使用者的輔助功能
-	對於身心障礙使用者減少了與之相關的運動以避免重複使力傷害。",
-	"homegroupTip": "家庭群組是一個允許分享檔案的功能
-	在家庭網路中使用 Windows 檔案總管。",
-	"superfetchTip": "Superfetch 會將常用應用程式預先載入到記憶體中，導致磁碟佔用率高，
-	尤其是在機械硬碟上更為明顯。",
+	"stickyTip": "相黏鍵是一個幫助 Windows 使用者的輔助功能\r\n\t對於身心障礙使用者減少了與之相關的運動以避免重複使力傷害。",
+	"homegroupTip": "家庭群組是一個允許分享檔案的功能\r\n\t在家庭網路中使用 Windows 檔案總管。",
+	"superfetchTip": "Superfetch 會將常用應用程式預先載入到記憶體中，導致磁碟佔用率高，\r\n\t尤其是在機械硬碟上更為明顯。",
 	"compatTip": "相容性助理服務檢測舊程式中的已知相容性問題。",
 	"disableOneDriveTip": "停用 OneDrive 雲端儲存整合。",
 	"oldMixerTip": "恢復傳統的音量混合器控制面板。",
-	"oldExplorerTip": "- 停用快速存取歷史記錄
-	- 將檔案總管預設檢視設定為「本機」
-	- 停用最近檔案
-	- 從工作列移除搜尋、任務和天氣
-	- 停用檔案歷史記錄功能",
+	"oldExplorerTip": "- 停用快速存取歷史記錄\r\n\t- 將檔案總管預設檢視設定為「本機」\r\n\t- 停用最近檔案\r\n\t- 從工作列移除搜尋、任務和天氣\r\n\t- 停用檔案歷史記錄功能",
 	"adsTip": "阻止廣告顯示在開始選單。",
 	"uODTip": "完全移除 OneDrive 雲端儲存整合。",
 	"peopleTip": "我的人脈是一個在工作列顯示最近聯絡人的新功能。",
 	"longPathsTip": "移除 256 個字元的最大路徑長度限制。",
 	"inkTip": "Windows Ink 提供數位筆支援，可在螢幕上繪圖。",
-	"spellTip": "僅使用觸控鍵盤的功能包括：
-	- 自動校正
-	- 文字建議
-	- 拼字檢查",
+	"spellTip": "僅使用觸控鍵盤的功能包括：\r\n\t- 自動校正\r\n\t- 文字建議\r\n\t- 拼字檢查",
 	"xboxTip": "Xbox Live 服務為 Xbox 遊戲提供串流、錄製和社交功能。",
-	"actionTip": "通知中心是一個通知和快速操作磁貼的中心位置，
-	例如 Wi-Fi、藍牙等。",
-	"autoUpdatesTip": "停用自動下載和安裝 Windows 更新。
-	相反，當有新的更新可用時，會有一個通知。
-	它還停用了傳送最佳化服務。",
-	"driversTip": "當 Windows 更新不斷替換一個適當的
-	有故障的工作磁碟。",
-	"telemetryServicesTip": "遙測服務追蹤並記錄使用資料，傳送回饋
-	供微軟分析。",
-	"privacyTip": "額外的隱私調整停用以下：
-	- 生物識別技術
-	- 地理位置
-	- 跨裝置分享應用程式
-	- 文字日誌記錄器
-	- 診斷",
-	"ccTip": "雲端剪貼簿在您的裝置上分享剪貼簿資料。
-	它允許在一個裝置上複製並黏貼到另一個裝置上。
-	需要微軟帳戶登入。",
-	"cortanaTip": "Cortana 是一個基於人工智慧的虛擬助理。
-	- 停用 Cortana。
-	- 停用開始選單中的網路搜尋
-	- 禁止保留搜尋歷史記錄",
-	"sensorTip": "管理感測器功能的服務，
-	如自動旋轉、自動亮度等。
-	僅適用於平板電腦或帶有觸控螢幕的裝置。",
+	"actionTip": "通知中心是一個通知和快速操作磁貼的中心位置，\r\n\t例如 Wi-Fi、藍牙等。",
+	"autoUpdatesTip": "停用自動下載和安裝 Windows 更新。\r\n\t相反，當有新的更新可用時，會有一個通知。\r\n\t它還停用了傳送最佳化服務。",
+	"driversTip": "當 Windows 更新不斷替換一個適當的\r\n\t有故障的工作磁碟。",
+	"telemetryServicesTip": "遙測服務追蹤並記錄使用資料，傳送回饋\r\n\t供微軟分析。",
+	"privacyTip": "額外的隱私調整停用以下：\r\n\t- 生物識別技術\r\n\t- 地理位置\r\n\t- 跨裝置分享應用程式\r\n\t- 文字日誌記錄器\r\n\t- 診斷",
+	"ccTip": "雲端剪貼簿在您的裝置上分享剪貼簿資料。\r\n\t它允許在一個裝置上複製並黏貼到另一個裝置上。\r\n\t需要微軟帳戶登入。",
+	"cortanaTip": "Cortana 是一個基於人工智慧的虛擬助理。\r\n\t- 停用 Cortana。\r\n\t- 停用開始選單中的網路搜尋\r\n\t- 禁止保留搜尋歷史記錄",
+	"sensorTip": "管理感測器功能的服務，\r\n\t如自動旋轉、自動亮度等。\r\n\t僅適用於平板電腦或帶有觸控螢幕的裝置。",
 	"castTip": "移除右鍵以分享媒體內容到 Miracast 裝置。",
 	"gameBarTip": "遊戲列是 Xbox 遊戲服務的快速存取選單。",
-	"insiderTip": "Windows Insider 計畫允許您在它們公開發布之前測試最新功能	。
-	對於不想參與的使用者來說，它被認為是不必要的服務。",
+	"insiderTip": "Windows Insider 計畫允許您在它們公開發布之前測試最新功能\t。\r\n\t對於不想參與的使用者來說，它被認為是不必要的服務。",
 	"tpmTip": "繞過安全開機和 TPM 2.0 要求，允許升級到 Windows 11。",
 	"leftTaskbarTip": "將工作列圖示向左對齊。",
 	"snapAssistTip": "當滑鼠懸停最大化按鈕時停用 Snap Assist 彈出視窗。",
@@ -420,18 +376,15 @@
 	"hibernateTip": "停用 Windows 休眠功能。",
 	"smb1Sw": "停用 SMBv1 協定",
 	"smb2Sw": "停用 SMBv2 協定",
-	"smbTip": "SMB{v} 協定負責 Windows 系統之間的檔案共享。
-	它已被更安全的 SMBv3 取代。",
+	"smbTip": "SMB{v} 協定負責 Windows 系統之間的檔案共享。\r\n\t它已被更安全的 SMBv3 取代。",
 	"smb2Warning": "停用 SMBv2 也會停用 SMBv3，因為兩者使用相同的通訊協定堆疊。",
 	"ntfsStampSw": "停用 NTFS 時間戳記",
-	"ntfsStampTip": "指示檔案的最後一次存取時間戳記。
-	停用它可以減少磁碟上的 I/O 操作。",
+	"ntfsStampTip": "指示檔案的最後一次存取時間戳記。\r\n\t停用它可以減少磁碟上的 I/O 操作。",
 	"autoStartToggle": "隨 Windows 啟動",
 	"nvidiaTelemetrySw": "停用 NVIDIA 遙測",
 	"dnsTitle": "快速更改 DNS 伺服器",
 	"vbsSw": "停用基於虛擬化的安全性",
-	"vbsTip": "核心功能，防止惡意驅動程式注入處理程序。
-	它對效能有負面影響。",
+	"vbsTip": "核心功能，防止惡意驅動程式注入處理程序。\r\n\t它對效能有負面影響。",
 	"winSearchSw": "停用搜尋",
 	"winSearchTip": "停用 Windows 搜尋服務。",
 	"storeUpdatesSw": "停用 Microsoft Store 更新",

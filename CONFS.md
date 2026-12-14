@@ -44,3 +44,13 @@
 
 - ```optimizer.exe /disablehpet```
 - ```optimizer.exe /enablehpet```
+
+## Unpark all CPU cores (removes core parking limits from the power plan) ##
+
+- ```optimizer.exe /unlockcores```
+
+## Apply a template without opening the UI ##
+
+See [Automation](https://github.com/hellzerg/optimizer/blob/master/AUTOMATION.md) for the full template reference.
+
+- ```optimizer.exe /config=template.json```

@@ -321,15 +321,7 @@
 	"virtualAdapters": "Adaptateurs virtuels",
 	"keyboards": "Claviers",
 	"pointings": "Dispositifs de pointage",
-	"performanceTip": "Collection de parametres internes de Windows pour optimiser les performances.
-Ces changements sont totalement surs.
-
-- Reduit le temps d'attente avant de tuer les processus non actifs.
-- Diminue le delai d'affichage des menus.
-- Desactive la notification de verification du manque d'espace disque
-- Desactive la fonction secouer pour reduire
-- Affiche toujours les extensions de fichiers
-- Affiche les fichiers caches",
+	"performanceTip": "Collection de parametres internes de Windows pour optimiser les performances.\r\nCes changements sont totalement surs.\r\n\r\n- Reduit le temps d'attente avant de tuer les processus non actifs.\r\n- Diminue le delai d'affichage des menus.\r\n- Desactive la notification de verification du manque d'espace disque\r\n- Desactive la fonction secouer pour reduire\r\n- Affiche toujours les extensions de fichiers\r\n- Affiche les fichiers caches",
 	"networkTip": "Windows met en œuvre un mecanisme de limitation du reseau qui restreint le trafic reseau lors de l'execution d'applications multimedia. Il peut egalement reduire les performances du reseau lorsque vous jouez a des jeux en ligne.",
 	"smartScreenTip": "SmartScreen analyse automatiquement les fichiers, les telechargements et les sites Web, en bloquant les contenus dangereux deja connus et vous avertit avant de les executer.",
 	"systemRestoreTip": "La restauration du systeme est une fonctionnalite qui permet de retablir l'etat de Windows a un etat anterieur de Windows afin de resoudre des dysfonctionnements ou d'autres problemes.",
@@ -355,31 +347,15 @@ Ces changements sont totalement surs.
 	"peopleTip": "My People est une nouvelle fonctionnalite qui affiche les contacts recents dans la barre des taches.",
 	"longPathsTip": "Supprime la limitation de la longueur maximale des chaines de caracteres a 256 caracteres.",
 	"inkTip": "Windows Ink fournit un support pour les stylos numeriques, pour dessiner sur l'ecran.",
-	"spellTip": "Des fonctionnalites reservees au clavier tactile comme:
-
-- Auto-correction
-- Suggestions de texte
-- Verification de l'orthographe",
+	"spellTip": "Des fonctionnalites reservees au clavier tactile comme:\r\n\r\n- Auto-correction\r\n- Suggestions de texte\r\n- Verification de l'orthographe",
 	"xboxTip": "Les services Xbox Live offrent des fonctionnalites de streaming, d'enregistrement et de contacts pour les jeux Xbox.",
 	"actionTip": "Le centre de notification est un endroit central pour les notifications et les fenetres d'action rapide, comme Wi-Fi, Bluetooth, etc.",
 	"autoUpdatesTip": "Desactive le telechargement et l'installation automatiques des mises a jour de Windows. A la place, une notification est emise lorsque de nouvelles mises a jour sont disponibles. Il desactive egalement le service d'optimisation de livraison.",
 	"driversTip": "Utile lorsque Windows Update remplace constamment un pilote fonctionnant correctement par un pilote defectueux.",
 	"telemetryServicesTip": "Les services de telemetrie suivent et enregistrent les donnees d'utilisation en envoyant un retour d'information pour analyse a Microsoft.",
-	"privacyTip": "Des reglages supplementaires de confidentialite desactivant les elements suivants:
-
-- Biometrie
-- Geolocalisation
-- Partage d'applications entre appareils
-- Enregistrement de texte
-- Diagnostics",
-	"ccTip": "Cloud Clipboard partage les donnees du presse-papiers entre vos appareils.
-Il permet de copier sur un appareil et de coller sur un autre.
-Necessite l'ouverture d'un compte Microsoft.",
-	"cortanaTip": "Cortana est un assistant virtuel base sur une IA.
-
-- Desactive Cortana.
-- Desactive la recherche Web dans le menu Demarrer
-- Empeche de conserver l'historique des recherches",
+	"privacyTip": "Des reglages supplementaires de confidentialite desactivant les elements suivants:\r\n\r\n- Biometrie\r\n- Geolocalisation\r\n- Partage d'applications entre appareils\r\n- Enregistrement de texte\r\n- Diagnostics",
+	"ccTip": "Cloud Clipboard partage les donnees du presse-papiers entre vos appareils.\r\nIl permet de copier sur un appareil et de coller sur un autre.\r\nNecessite l'ouverture d'un compte Microsoft.",
+	"cortanaTip": "Cortana est un assistant virtuel base sur une IA.\r\n\r\n- Desactive Cortana.\r\n- Desactive la recherche Web dans le menu Demarrer\r\n- Empeche de conserver l'historique des recherches",
 	"sensorTip": "Services qui gerent les fonctionnalites des capteurs, comme l'auto-rotation, l'auto-luminosite, etc. Utile uniquement pour les tablettes ou les appareils avec un ecran tactile.",
 	"castTip": "Supprime le clic droit pour partager du contenu multimedia vers des appareils Miracast.",
 	"gameBarTip": "Game Bar est un menu d'acces rapide aux services de jeux Xbox.",
